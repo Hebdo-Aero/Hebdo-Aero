@@ -1,0 +1,52 @@
+{
+  "numero": 5,
+  "date": "2026-11-08",
+  "periode": "2 au 8 novembre 2026",
+  "cartes": [
+    {
+      "jour": "lundi",
+      "type": "chiffre",
+      "fichier": "2026-11-08-1.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-08-1.jpg",
+      "story": "2026-11-08-1-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-08-1-story.jpg",
+      "legende": "25 : Nombre minimal de vols de passagers visés par des menaces à la bombe en Europe le 5 novembre, avec trois déroutements et des escortes de chasseurs.\n\nC'est le chiffre de la semaine ✈️\n\nÀ lire dans le N° 5 d'Hebdo Aero, avec toutes les sources : lien en bio 👉 hebdo-aero.github.io/Hebdo-Aero\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    },
+    {
+      "jour": "mardi",
+      "type": "une",
+      "fichier": "2026-11-08-2.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-08-2.jpg",
+      "story": "2026-11-08-2-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-08-2-story.jpg",
+      "legende": "Avolon finalise sa commande de 140 Boeing 737 MAX 10, la plus grosse d'un loueur\n\nBoeing a confirmé que la commande de 140 appareils annoncée le 9 octobre par le loueur Avolon porte sur le 737 MAX 10, dernière version certifiée de la famille. Il s'agit de la plus importante commande de 737 MAX jamais passée par un loueur. Le carnet d'Avolon en 737 MAX restant à livrer dépasse ainsi 240 appareils, selon Air Journal.\n\nÀ lire dans le N° 5 d'Hebdo Aero, avec toutes les sources : lien en bio 👉 hebdo-aero.github.io/Hebdo-Aero\n\nRésumés rédigés avec l'IA à partir des sources citées sur le site.\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    },
+    {
+      "jour": "mercredi",
+      "type": "une",
+      "fichier": "2026-11-08-3.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-08-3.jpg",
+      "story": "2026-11-08-3-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-08-3-story.jpg",
+      "legende": "Ryanair : bénéfice semestriel en baisse de 15 % à 2,15 Md€, le carburant en cause\n\nRyanair a publié le 2 novembre un bénéfice net de 2,15 milliards d'euros sur les six premiers mois de son exercice, en recul de 15 % malgré 6 % de passagers en plus. Le groupe invoque la baisse des tarifs et le coût du carburant non couvert. Il évoque plusieurs pistes pour contenir la facture, dont des gels de salaires.\n\nÀ lire dans le N° 5 d'Hebdo Aero, avec toutes les sources : lien en bio 👉 hebdo-aero.github.io/Hebdo-Aero\n\nRésumés rédigés avec l'IA à partir des sources citées sur le site.\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    },
+    {
+      "jour": "jeudi",
+      "type": "breves",
+      "fichier": "2026-11-08-4.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-08-4.jpg",
+      "story": "2026-11-08-4-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-08-4-story.jpg",
+      "legende": "Ce qu'il fallait aussi retenir cette semaine dans l'aviation commerciale ✈️\n\n▸ Air France-KLM : résultat opérationnel de 1,35 Md€ au 3e trimestre, KLM supprime 1 000 postes\n▸ Airbus : Washington demande des précisions sur un prêt de 3 Md€ de la BEI\n▸ Qantas cède 44 Boeing 737NG et 88 moteurs à AerFin sur sept ans\n▸ American Airlines reprend les vols vers Haïti près de deux ans après les tirs sur des avions\n\nLes détails et les sources dans le N° 5 : lien en bio 👉 hebdo-aero.github.io/Hebdo-Aero\n\nRésumés rédigés avec l'IA à partir des sources citées sur le site.\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    },
+    {
+      "jour": "samedi",
+      "type": "demain",
+      "fichier": "2026-11-08-5.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-08-5.jpg",
+      "story": "2026-11-08-5-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-08-5-story.jpg",
+      "legende": "Demain matin, le N° 6 d'Hebdo Aero : toute l'actu de l'aviation commerciale de la semaine, résumée en 5 minutes et sourcée ✈️\n\nLien en bio pour ne pas le rater 👉 hebdo-aero.github.io/Hebdo-Aero\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    }
+  ]
+}

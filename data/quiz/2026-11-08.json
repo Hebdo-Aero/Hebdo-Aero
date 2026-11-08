@@ -1,0 +1,164 @@
+{
+  "numero": 5,
+  "date": "2026-11-08",
+  "questions": [
+    {
+      "niveau": "curieux",
+      "sujet": "une-2",
+      "question": "Quel avion le loueur Avolon a-t-il commandé en 140 exemplaires ?",
+      "options": [
+        "Airbus A320neo",
+        "Boeing 737 MAX 10",
+        "Airbus A321XLR",
+        "Embraer E195-E2"
+      ],
+      "bonne": 1,
+      "explication": "Boeing a confirmé que cette commande record pour un loueur porte sur le 737 MAX 10, dernière version certifiée de la famille."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "une-3",
+      "question": "Quel facteur Ryanair met-il en avant pour expliquer la baisse de son bénéfice semestriel ?",
+      "options": [
+        "Une grève des pilotes",
+        "Un manque d'avions livrés",
+        "Le carburant non couvert",
+        "La hausse des taxes d'aéroport"
+      ],
+      "bonne": 2,
+      "explication": "La compagnie irlandaise attribue ce recul au coût du carburant qu'elle n'avait pas couvert, ainsi qu'à la baisse des tarifs."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-1",
+      "question": "Quelle compagnie du groupe Air France-KLM annonce environ 1 000 suppressions de postes ?",
+      "options": [
+        "Air France",
+        "Transavia",
+        "KLM",
+        "Air France Hop"
+      ],
+      "bonne": 2,
+      "explication": "C'est KLM qui lance une restructuration avec environ un millier de postes supprimés."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-2",
+      "question": "Quel pays demande des précisions sur un prêt de 3 Md€ accordé à Airbus ?",
+      "options": [
+        "La Chine",
+        "Le Royaume-Uni",
+        "Le Canada",
+        "Les États-Unis"
+      ],
+      "bonne": 3,
+      "explication": "Washington soupçonne ce financement de fausser la concurrence avec Boeing et évoque une menace sur la trêve commerciale avec Bruxelles."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-5",
+      "question": "Quelle compagnie a vendu 44 Boeing 737NG au spécialiste britannique AerFin ?",
+      "options": [
+        "Qantas",
+        "Ryanair",
+        "American Airlines",
+        "Air France-KLM"
+      ],
+      "bonne": 0,
+      "explication": "Qantas cède ces appareils en renouvelant sa flotte, où arrivent des Airbus A321XLR."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-6",
+      "question": "Quelle compagnie américaine a repris les vols quotidiens vers le Cap-Haïtien depuis Miami ?",
+      "options": [
+        "Delta Air Lines",
+        "United Airlines",
+        "JetBlue",
+        "American Airlines"
+      ],
+      "bonne": 3,
+      "explication": "American Airlines est la première grande compagnie américaine à rétablir un service vers Haïti, avec un vol quotidien en Boeing 737."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-2",
+      "question": "À quelle date le loueur Avolon avait-il annoncé sa commande de 737 MAX 10 ?",
+      "options": [
+        "Le 2 octobre",
+        "Le 9 octobre",
+        "Le 21 octobre",
+        "Le 4 novembre"
+      ],
+      "bonne": 1,
+      "explication": "L'annonce initiale du loueur remonte au 9 octobre, Boeing en ayant confirmé le contenu depuis."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-3",
+      "question": "Quel bénéfice net Ryanair a-t-il affiché sur le premier semestre de son exercice ?",
+      "options": [
+        "1,45 Md€",
+        "1,85 Md€",
+        "2,55 Md€",
+        "2,15 Md€"
+      ],
+      "bonne": 3,
+      "explication": "Le groupe a publié 2,15 milliards d'euros de bénéfice net, en recul de 15 % malgré davantage de passagers."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-1",
+      "question": "Quel avion KLM utilisera davantage sur son réseau européen dans sa restructuration ?",
+      "options": [
+        "Embraer E195-E2",
+        "Airbus A220-300",
+        "Boeing 737-800",
+        "Airbus A320neo"
+      ],
+      "bonne": 0,
+      "explication": "La restructuration de KLM prévoit un recours accru à l'Embraer E195-E2 sur les lignes européennes."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-2",
+      "question": "Quelle institution a accordé à Airbus le financement record de 3 Md€ ?",
+      "options": [
+        "La Banque mondiale",
+        "La Banque centrale européenne",
+        "La Banque de France",
+        "La Banque européenne d'investissement"
+      ],
+      "bonne": 3,
+      "explication": "Le prêt vient de la BEI, qui l'a consenti selon Airbus aux conditions du marché pour financer ses investissements."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-5",
+      "question": "Sur combien d'années s'étalent les transferts des 737NG de Qantas vers AerFin ?",
+      "options": [
+        "Trois ans",
+        "Cinq ans",
+        "Sept ans",
+        "Dix ans"
+      ],
+      "bonne": 2,
+      "explication": "Les 44 appareils et leurs 88 moteurs CFM56-7B quitteront Qantas progressivement sur sept ans."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-6",
+      "question": "Quelle liaison American Airlines a-t-elle lancée le 1er novembre ?",
+      "options": [
+        "Miami–Port-au-Prince",
+        "New York–Cap-Haïtien",
+        "Fort Lauderdale–Cap-Haïtien",
+        "Miami–Cap-Haïtien"
+      ],
+      "bonne": 3,
+      "explication": "La compagnie exploite désormais une rotation quotidienne entre Miami et Cap-Haïtien, en Boeing 737."
+    }
+  ],
+  "genere_par": "claude-sonnet-5-5",
+  "genere_le": "2026-11-08T06:00:14+00:00"
+}

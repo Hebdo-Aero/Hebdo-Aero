@@ -1,0 +1,190 @@
+{
+  "titre": "Alertes à la bombe en Europe, commande record d'Avolon et bénéfice en baisse chez Ryanair",
+  "edito": "La semaine a été marquée par une série d'alertes à la bombe en Europe : au moins 25 vols ont été visés le 5 novembre, avec trois déroutements et des escortes de chasseurs, sans qu'aucun explosif ne soit découvert. Côté commercial, Avolon a confirmé une commande de 140 Boeing 737 MAX 10, la plus importante jamais passée par un loueur pour la famille 737 MAX. Les résultats financiers montrent l'effet du carburant : Ryanair affiche un bénéfice semestriel en recul de 15 %, tandis qu'Air France-KLM annonce un résultat trimestriel supérieur aux attentes tout en relevant sa prévision de coûts de carburant. Sur le plan réglementaire et industriel, la FAA impose des inspections sur certains Boeing 787, et Washington demande des précisions sur un prêt de la BEI à Airbus.",
+  "illustration": "airplane wing sunrise",
+  "chiffre": {
+    "valeur": "25",
+    "legende": "Nombre minimal de vols de passagers visés par des menaces à la bombe en Europe le 5 novembre, avec trois déroutements et des escortes de chasseurs.",
+    "source": {
+      "nom": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/bomb-threats-europe-flights-fighter-escorts-diversions"
+    }
+  },
+  "une": [
+    {
+      "titre": "Alertes à la bombe en Europe : au moins 25 vols visés le 5 novembre, escortes de chasseurs",
+      "resume": "Après une première série d'alertes le 3 novembre, notamment un Boeing 737 MAX 8 de LOT dérouté vers Varsovie-Modlin, au moins 25 vols ont été visés le 5 novembre. Des chasseurs ont escorté des appareils en France, en Italie et en Bulgarie, avec trois déroutements ; les fouilles n'ont révélé aucun explosif. Un A320 d'Aer Lingus (Dublin–Rome, 157 personnes à bord) s'est posé à Évreux, où le parquet a ouvert une enquête sur le comportement présumé du commandant de bord.",
+      "categorie": "Sécurité & sûreté",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/bomb-threats-europe-flights-fighter-escorts-diversions"
+        },
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/ryanair-wizz-air-lot-polish-sas-targeted-bomb-threat"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-06-aer-lingus-deux-chasseurs-pour-escorter-le-dublin-rome-le-commandant-de-bord-vise-par-une-enquete-5278704.html"
+        }
+      ],
+      "illustration": "airport security terminal"
+    },
+    {
+      "titre": "Avolon finalise sa commande de 140 Boeing 737 MAX 10, la plus grosse d'un loueur",
+      "resume": "Boeing a confirmé que la commande de 140 appareils annoncée le 9 octobre par le loueur Avolon porte sur le 737 MAX 10, dernière version certifiée de la famille. Il s'agit de la plus importante commande de 737 MAX jamais passée par un loueur. Le carnet d'Avolon en 737 MAX restant à livrer dépasse ainsi 240 appareils, selon Air Journal.",
+      "categorie": "Constructeurs & commandes",
+      "region": "Monde",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/avolon-boeing-737-max-10-order"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-04-boeing-avolon-frappe-fort-avec-140-737-max-10-5278671.html"
+        },
+        {
+          "nom": "Le Journal de l'Aviation",
+          "url": "https://www.journal-aviation.com/actualites-industrie-aeronautique/avions-commerciaux/avolon-finalise-sa-commande-pour-140-boeing-20261104.html"
+        }
+      ],
+      "illustration": "jet aircraft assembly line"
+    },
+    {
+      "titre": "Ryanair : bénéfice semestriel en baisse de 15 % à 2,15 Md€, le carburant en cause",
+      "resume": "Ryanair a publié le 2 novembre un bénéfice net de 2,15 milliards d'euros sur les six premiers mois de son exercice, en recul de 15 % malgré 6 % de passagers en plus. Le groupe invoque la baisse des tarifs et le coût du carburant non couvert. Il évoque plusieurs pistes pour contenir la facture, dont des gels de salaires.",
+      "categorie": "Résultats & marchés",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/ryanair-pay-freezes-fuel-price-financial-result"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-02-ryanair-le-kerosene-plombe-les-benefices-les-salaires-dans-le-viseur-5278646.html"
+        }
+      ],
+      "illustration": "low cost airliner boarding"
+    }
+  ],
+  "breves": [
+    {
+      "titre": "Air France-KLM : résultat opérationnel de 1,35 Md€ au 3e trimestre, KLM supprime 1 000 postes",
+      "resume": "Air France-KLM a dégagé un résultat d'exploitation ajusté de 1,35 milliard d'euros au troisième trimestre, au-dessus des attentes des analystes (1,1 milliard), et un bénéfice net de 938 millions. Le groupe a toutefois relevé sa prévision de coûts de carburant. KLM annonce une restructuration avec environ 1 000 suppressions de postes et un recours accru aux Embraer E195-E2 sur son réseau européen.",
+      "categorie": "Résultats & marchés",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/air-france-klm-q3-2026-profit-klm-job-cuts"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-05-klm-se-restructure-1-000-postes-en-moins-et-un-virage-vers-les-embraer-e195-e2-5278687.html"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-06-air-france-klm-le-benefice-grimpe-de-22-au-troisieme-trimestre-5278697.html"
+        }
+      ],
+      "illustration": "airline aircraft apron"
+    },
+    {
+      "titre": "Airbus : Washington demande des précisions sur un prêt de 3 Md€ de la BEI",
+      "resume": "Les États-Unis réclament des explications sur un financement record de 3 milliards d'euros accordé à Airbus par la Banque européenne d'investissement, soupçonné de fausser la concurrence avec Boeing. Washington laisse planer une menace sur la trêve commerciale avec Bruxelles. Airbus affirme que l'opération a été conclue aux conditions du marché pour financer ses investissements.",
+      "categorie": "Constructeurs & commandes",
+      "region": "Monde",
+      "sources": [
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-03-airbus-washington-menace-la-treve-commerciale-pour-un-pret-europeen-de-3-milliards-deuros-5278651.html"
+        }
+      ],
+      "illustration": "aircraft factory wing"
+    },
+    {
+      "titre": "Boeing 787 : la FAA impose des inspections des réservoirs liées au risque de foudre",
+      "resume": "La FAA a publié le 2 novembre une consigne de navigabilité visant certains 787-8, 787-9 et 787-10, faute de preuve que des contrôles obligatoires du mastic de réservoir aient été réalisés en fabrication. L'enjeu est d'éviter une source d'inflammation en cas de foudroiement. Environ 60 appareils immatriculés aux États-Unis sont concernés.",
+      "categorie": "Sécurité & sûreté",
+      "region": "Amérique du Nord",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/faa-boeing-787-fuel-tank-inspections-lightning-risk"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-04-reservoirs-du-boeing-787-des-controles-de-fabrication-non-verifies-declenchent-une-directive-de-la-faa-5278669.html"
+        }
+      ],
+      "illustration": "airplane maintenance inspection"
+    },
+    {
+      "titre": "Crash d'un Learjet 60 en Floride : le NTSB confirme une séparation en vol d'éléments de l'empennage",
+      "resume": "Neuf personnes sont mortes le 1er novembre dans l'accident d'un Learjet 60 dans le comté de Palm Beach, en Floride, après que l'équipage a signalé givrage et turbulences. Le NTSB a retrouvé trois morceaux de la gouverne de profondeur gauche à plusieurs kilomètres du point d'impact, ce qui confirme une séparation en vol. Il reste à déterminer si elle a causé la perte de contrôle ou si elle en résulte.",
+      "categorie": "Sécurité & sûreté",
+      "region": "Amérique du Nord",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/florida-learjet-crash-nine-killed-icing-turbulence"
+        },
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/learjet-elevator-pieces-florida-crash"
+        },
+        {
+          "nom": "Aviation24.be",
+          "url": "https://www.aviation24.be/manufacturers/learjet/florida-learjet-crash-flight-data-and-recovered-elevator-offer-clues/"
+        }
+      ],
+      "illustration": "business jet runway"
+    },
+    {
+      "titre": "Qantas cède 44 Boeing 737NG et 88 moteurs à AerFin sur sept ans",
+      "resume": "Qantas a vendu 44 Boeing 737 Next Generation, avec 88 moteurs CFM56-7B, au spécialiste britannique AerFin, selon une annonce du 4 novembre. Les transferts s'étaleront sur sept ans, le premier appareil devant quitter la compagnie avant la fin de l'année. Cette cession accompagne le renouvellement de la flotte, où arrivent des Airbus A321XLR.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Asie-Pacifique",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/qantas-sells-44-boeing-737ngs-to-aerfin-as-part-of-fleet-retirement-plans"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-05-qantas-cede-44-boeing-737-a-aerfin-et-prepare-la-releve-en-airbus-a321xlr-5278681.html"
+        }
+      ],
+      "illustration": "retired airliner parked"
+    },
+    {
+      "titre": "American Airlines reprend les vols vers Haïti près de deux ans après les tirs sur des avions",
+      "resume": "American Airlines a lancé le 1er novembre une liaison quotidienne Miami–Cap-Haïtien en Boeing 737. Elle devient la première grande compagnie américaine à rétablir un service vers Haïti, après les tirs visant des avions commerciaux en novembre 2024.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Amérique latine",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/american-airlines-resumes-haiti-flights-2026"
+        }
+      ],
+      "illustration": "airplane tropical airport"
+    }
+  ],
+  "numero": 5,
+  "date": "2026-11-08",
+  "debut": "2026-11-02",
+  "fin": "2026-11-08",
+  "genere_par": "claude-sonnet-5-5",
+  "genere_le": "2026-11-08T05:58:06+00:00",
+  "image": {
+    "fichier": "2026-11-08-couverture.jpg",
+    "auteur": "garten-gg",
+    "page": "https://pixabay.com/photos/aircraft-sunset-silhouette-clouds-1362586/",
+    "source": "Pixabay"
+  }
+}
