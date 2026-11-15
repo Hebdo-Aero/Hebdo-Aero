@@ -1,0 +1,164 @@
+{
+  "numero": 6,
+  "date": "2026-11-15",
+  "questions": [
+    {
+      "niveau": "curieux",
+      "sujet": "une-2",
+      "question": "Pourquoi Boeing annonce-t-il une réduction d'environ 5 % des effectifs de sa division avions commerciaux ?",
+      "options": [
+        "La production monte en cadence plus lentement que prévu",
+        "Le carnet de commandes est devenu trop petit",
+        "Elle délocalise ses usines vers un autre pays",
+        "Elle abandonne la fabrication d'avions commerciaux"
+      ],
+      "bonne": 0,
+      "explication": "La direction justifie les suppressions de postes par une montée en cadence de la production plus lente qu'espéré."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "une-3",
+      "question": "Quel fonds d'investissement américain va racheter la compagnie à bas coûts easyJet ?",
+      "options": [
+        "Blackstone",
+        "KKR",
+        "Apollo",
+        "Carlyle"
+      ],
+      "bonne": 2,
+      "explication": "Les actionnaires d'easyJet ont approuvé l'offre de rachat présentée par le fonds américain Apollo."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-1",
+      "question": "Que célèbre la livrée bleu foncé du nouvel A350-1000 de Lufthansa ?",
+      "options": [
+        "Un partenariat avec Airbus",
+        "Les 100 ans de la compagnie",
+        "L'arrivée du Wi-Fi à bord",
+        "La fusion avec une autre compagnie"
+      ],
+      "bonne": 1,
+      "explication": "Cette peinture spéciale a été choisie pour marquer le centenaire de la compagnie allemande."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-2",
+      "question": "Quel avion Emirates a-t-elle acheté après l'avoir longtemps loué auprès de Lesha Bank ?",
+      "options": [
+        "Boeing 777",
+        "Airbus A330",
+        "Airbus A350",
+        "Airbus A380"
+      ],
+      "bonne": 3,
+      "explication": "Emirates devient propriétaire de six A380-800 qu'elle exploitait jusque-là en location."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-6",
+      "question": "À partir de quelle matière la start-up Circularity Fuels produit-elle du kérosène synthétique ?",
+      "options": [
+        "Lisier de vaches",
+        "Huile de friture usagée",
+        "Algues marines",
+        "Déchets de bois"
+      ],
+      "bonne": 0,
+      "explication": "Le biogaz brut issu du lisier d'une exploitation laitière a été transformé en carburant d'aviation synthétique."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-7",
+      "question": "Dans quelle ville Air Côte d'Ivoire a-t-elle inauguré son nouveau club privé pour voyageurs fidèles ?",
+      "options": [
+        "Yamoussoukro",
+        "Bouaké",
+        "Dakar",
+        "Abidjan"
+      ],
+      "bonne": 3,
+      "explication": "Le Club Air Côte d'Ivoire a été inauguré à Abidjan, sur invitation, pour des passagers Première et Affaires."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-2",
+      "question": "Environ combien de postes Boeing Commercial Airplanes prévoit-elle de supprimer ?",
+      "options": [
+        "1 500",
+        "2 500",
+        "3 500",
+        "5 000"
+      ],
+      "bonne": 1,
+      "explication": "Les 5 % annoncés représentent environ 2 500 postes, en partie via des départs non remplacés."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-3",
+      "question": "À quelle échéance la clôture du rachat d'easyJet par Apollo est-elle attendue ?",
+      "options": [
+        "Fin décembre 2026",
+        "Fin juin 2027",
+        "Fin septembre 2027",
+        "Fin mars 2027"
+      ],
+      "bonne": 3,
+      "explication": "La transaction doit être finalisée d'ici fin mars 2027, sous réserve d'accords judiciaires et réglementaires."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-1",
+      "question": "Combien de sièges compte la cabine Allegris de l'A350-1000 livré à Lufthansa ?",
+      "options": [
+        "250",
+        "350",
+        "300",
+        "400"
+      ],
+      "bonne": 2,
+      "explication": "La cabine Allegris de cet appareil est configurée avec 300 sièges répartis en quatre classes."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-2",
+      "question": "De quel pays est originaire Lesha Bank, qui vend six A380 à Emirates ?",
+      "options": [
+        "Qatar",
+        "Arabie saoudite",
+        "Koweït",
+        "Bahreïn"
+      ],
+      "bonne": 0,
+      "explication": "Lesha Bank est un établissement qatari qui a confirmé la vente de ces six appareils."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-5",
+      "question": "Combien de phases de construction sont prévues pour le projet du Concourse E à Washington Dulles ?",
+      "options": [
+        "Deux",
+        "Trois",
+        "Six",
+        "Quatre"
+      ],
+      "bonne": 3,
+      "explication": "L'ouverture du Concourse E achève la première des quatre phases de construction programmées."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-6",
+      "question": "Quelle a été la durée de l'essai mené par Circularity Fuels près de Madera ?",
+      "options": [
+        "Six semaines",
+        "Trois mois",
+        "Six mois",
+        "Un an"
+      ],
+      "bonne": 2,
+      "explication": "L'entreprise affirme avoir conduit un essai de six mois dans une exploitation laitière californienne."
+    }
+  ],
+  "genere_par": "claude-sonnet-5-5",
+  "genere_le": "2026-11-15T06:07:57+00:00"
+}

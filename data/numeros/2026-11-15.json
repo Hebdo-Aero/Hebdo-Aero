@@ -1,0 +1,187 @@
+{
+  "titre": "Décollages stoppés aux États-Unis, Boeing réduit ses effectifs, easyJet vote pour Apollo",
+  "edito": "Cette semaine, la fragilité des infrastructures a été mise en évidence aux États-Unis : une panne de communications a conduit la FAA à interdire tous les décollages pendant plus de quatre heures, une première à l'échelle nationale depuis janvier 2023. Le secrétaire aux Transports a demandé au Congrès les fonds nécessaires pour moderniser le contrôle aérien. Côté industrie, Boeing annonce la suppression d'environ 5 % des effectifs de sa division avions commerciaux, la montée en cadence étant plus lente que prévu, alors que son carnet de commandes dépasse 6 300 appareils. Du côté des compagnies, les actionnaires d'easyJet ont approuvé le rachat par le fonds Apollo pour 5,7 milliards de livres sterling, dont la clôture est attendue d'ici fin mars 2027.",
+  "illustration": "airport runway aircraft dusk",
+  "chiffre": {
+    "valeur": "2 500",
+    "legende": "Nombre approximatif de postes que Boeing prévoit de supprimer dans sa division avions commerciaux, soit environ 5 % de ses effectifs.",
+    "source": {
+      "nom": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/boeing-commercial-airplanes-workforce-cuts-737-production"
+    }
+  },
+  "une": [
+    {
+      "titre": "Panne de communications : la FAA stoppe tous les décollages aux États-Unis plus de quatre heures",
+      "resume": "Le 13 novembre peu avant 16 h (heure de l'Est), la FAA a interdit les décollages sur tout le territoire après une panne de communications touchant l'ensemble des centres de contrôle en route du pays. C'est le premier arrêt national depuis janvier 2023 et seulement le deuxième depuis les attentats du 11 septembre 2001. La mesure a été levée à 20 h 15, après plus de quatre heures, avec des milliers d'annulations et des perturbations prolongées. Le secrétaire aux Transports Sean Duffy a ensuite réclamé au Congrès les fonds nécessaires à la modernisation du contrôle aérien.",
+      "categorie": "Sécurité & sûreté",
+      "region": "Amérique du Nord",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/faa-nationwide-ground-stop-atc-communications-november-2026"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-14-panne-du-controle-aerien-aux-etats-unis-la-suspension-des-decollages-levee-les-perturbations-se-prolongent-5278855.html"
+        },
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/duffy-congress-atc-funding-nationwide-outage"
+        }
+      ],
+      "illustration": "air traffic control tower"
+    },
+    {
+      "titre": "Boeing va supprimer environ 5 % des effectifs de sa division avions commerciaux",
+      "resume": "Stephanie Pope, patron de Boeing Commercial Airplanes, a annoncé le 9 novembre aux salariés une réduction d'environ 5 % des effectifs, car la montée en cadence est plus lente que prévu. Cela représente environ 2 500 postes sur les 50 500 employés fin 2025, une partie devant disparaître par départs non remplacés. Les licenciements pourraient être notifiés dès décembre. Le constructeur conserve pourtant plus de 6 300 avions à son carnet de commandes, selon Aerobuzz.",
+      "categorie": "Constructeurs & commandes",
+      "region": "Amérique du Nord",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/boeing-commercial-airplanes-workforce-cuts-737-production"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-10-boeing-la-reprise-industrielle-patine-environ-2-500-postes-menaces-5278769.html"
+        },
+        {
+          "nom": "Aerobuzz",
+          "url": "https://www.aerobuzz.fr/industrie/boeing-prevoit-2-500-suppressions-de-postes-dans-sa-division-avions-commerciaux/"
+        }
+      ],
+      "illustration": "aircraft assembly factory"
+    },
+    {
+      "titre": "Les actionnaires d'easyJet approuvent le rachat de 5,7 milliards de livres par Apollo",
+      "resume": "Le 11 novembre, 97,07 % des voix exprimées lors de l'assemblée convoquée par le tribunal ont soutenu l'offre du fonds américain Apollo, et 96,67 % ont approuvé la résolution de mise en œuvre en assemblée générale. La transaction valorise la compagnie britannique à bas coûts 5,7 milliards de livres sterling. Sa clôture est attendue d'ici fin mars 2027, sous réserve d'accords judiciaires et réglementaires, et mettrait fin à la cotation d'easyJet à la Bourse de Londres.",
+      "categorie": "Résultats & marchés",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/easyjet-shareholders-approve-apollo-takeover"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-12-easyjet-les-actionnaires-disent-oui-a-apollo-leurope-reste-a-convaincre-5278810.html"
+        }
+      ],
+      "illustration": "stock market trading screen"
+    }
+  ],
+  "breves": [
+    {
+      "titre": "Lufthansa reçoit son premier A350-1000, son 700e Airbus",
+      "resume": "Lufthansa a pris livraison à Toulouse, le 10 novembre, de l'A350-1000 « Deutschland » (D-AIFA), paré d'une livrée bleu foncé célébrant les 100 ans de la compagnie. Il s'agit du 700e Airbus du groupe et de son premier long-courrier équipé du Wi-Fi Starlink. La cabine Allegris compte 300 sièges en quatre classes.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/lufthansa-receives-first-a350-1000-its-700th-airbus-aircraft"
+        },
+        {
+          "nom": "Aerobuzz",
+          "url": "https://www.aerobuzz.fr/breves-transport-aerien/lufthansa-prend-livraison-de-son-premier-airbus-a350-1000/"
+        }
+      ],
+      "illustration": "widebody jet delivery"
+    },
+    {
+      "titre": "Emirates devient propriétaire de six A380 jusqu'ici loués auprès de Lesha Bank",
+      "resume": "Lesha Bank, établissement qatari, a confirmé le 10 novembre la vente à Emirates de six Airbus A380-800 que la compagnie exploitait en location. Deux transactions sont déjà conclues ; les quatre autres s'échelonneront jusqu'en avril 2028, à l'échéance de chaque contrat.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Moyen-Orient",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/emirates-airbus-a380-aircraft-lesha-bank"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-12-emirates-mise-sur-la-duree-et-rachete-six-airbus-a380-5278817.html"
+        }
+      ],
+      "illustration": "large double-deck airliner"
+    },
+    {
+      "titre": "ACI Europe réclame une nouvelle coopération face aux drones, fausses alertes et cyberattaques",
+      "resume": "Présentée le 12 novembre, la nouvelle stratégie d'ACI Europe répond aux alertes à la bombe, incursions de drones et attaques informatiques qui peuvent désorganiser l'ensemble du réseau aérien. Elle demande un meilleur partage du renseignement entre aéroports, compagnies et pouvoirs publics, des responsabilités clairement établies et des financements dédiés.",
+      "categorie": "Sécurité & sûreté",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-12-drones-cyberattaques-fausses-alertes-les-aeroports-europeens-reclament-un-sursaut-5278816.html"
+        }
+      ],
+      "illustration": "airport security checkpoint"
+    },
+    {
+      "titre": "IATA : près de la moitié des enquêtes d'accident n'ont pas de rapport final publié",
+      "resume": "L'IATA indique que près de la moitié des accidents enquêtés selon les règles internationales n'ont toujours pas de rapport final publié. Son directeur de la sécurité, Mark Searle, a jugé cette absence de progrès inacceptable lors du sommet international de la sécurité aérienne à Montréal, le 12 novembre. L'association estime que cela limite l'identification des dangers.",
+      "categorie": "Sécurité & sûreté",
+      "region": "Monde",
+      "sources": [
+        {
+          "nom": "Simple Flying",
+          "url": "https://simpleflying.com/iata-half-air-accident-investigations-lack-final-reports/"
+        }
+      ],
+      "illustration": "aviation safety investigation"
+    },
+    {
+      "titre": "United ouvre le nouveau Concourse E à Washington Dulles",
+      "resume": "United Airlines et l'autorité aéroportuaire de Washington ont ouvert au public, le 10 novembre, le Concourse E de l'aéroport de Washington Dulles. C'est le premier équipement de ce type ouvert à Dulles depuis près de vingt ans. Il marque l'achèvement de la première des quatre phases de construction prévues.",
+      "categorie": "Aéroports & maintenance",
+      "region": "Amérique du Nord",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/united-airlines-opens-new-concourse-e-at-washington-dulles-airport"
+        }
+      ],
+      "illustration": "airport terminal concourse"
+    },
+    {
+      "titre": "Une start-up californienne produit du kérosène synthétique à partir de lisier de vaches",
+      "resume": "Circularity Fuels affirme avoir mené, dans une exploitation laitière près de Madera, un essai de six mois transformant du biogaz brut issu de lisier en kérosène synthétique conforme aux normes aviation pour mélange. L'entreprise a récemment levé 7 millions de dollars pour construire une usine de démonstration.",
+      "categorie": "Innovation & environnement",
+      "region": "Amérique du Nord",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/california-startup-cow-manure-jet-fuel"
+        }
+      ],
+      "illustration": "biofuel refinery plant"
+    },
+    {
+      "titre": "Air Côte d'Ivoire lance un club privé pour ses voyageurs fidèles à Abidjan",
+      "resume": "Air Côte d'Ivoire a inauguré à Abidjan le Club Air Côte d'Ivoire, cercle accessible sur invitation et réunissant 150 membres fondateurs. Il s'adresse aux passagers des classes Première et Affaires, sélectionnés notamment selon leur fréquence de voyage sur la liaison Abidjan–Paris.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Afrique",
+      "sources": [
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-14-air-cote-divoire-un-club-prive-et-des-rencontres-exclusives-pour-ses-voyageurs-fideles-5278864.html"
+        }
+      ],
+      "illustration": "business class lounge"
+    }
+  ],
+  "numero": 6,
+  "date": "2026-11-15",
+  "debut": "2026-11-09",
+  "fin": "2026-11-15",
+  "genere_par": "claude-sonnet-5-5",
+  "genere_le": "2026-11-15T06:01:17+00:00",
+  "image": {
+    "fichier": "2026-11-15-couverture.jpg",
+    "auteur": "FrankyFromGermany",
+    "page": "https://pixabay.com/photos/aircraft-airport-runway-biplane-547105/",
+    "source": "Pixabay"
+  }
+}

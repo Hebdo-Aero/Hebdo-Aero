@@ -1,0 +1,52 @@
+{
+  "numero": 6,
+  "date": "2026-11-15",
+  "periode": "9 au 15 novembre 2026",
+  "cartes": [
+    {
+      "jour": "lundi",
+      "type": "chiffre",
+      "fichier": "2026-11-15-1.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-15-1.jpg",
+      "story": "2026-11-15-1-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-15-1-story.jpg",
+      "legende": "2 500 : Nombre approximatif de postes que Boeing prévoit de supprimer dans sa division avions commerciaux, soit environ 5 % de ses effectifs.\n\nC'est le chiffre de la semaine ✈️\n\nÀ lire dans le N° 6 d'Hebdo Aero, avec toutes les sources : lien en bio 👉 hebdo-aero.github.io/Hebdo-Aero\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    },
+    {
+      "jour": "mardi",
+      "type": "une",
+      "fichier": "2026-11-15-2.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-15-2.jpg",
+      "story": "2026-11-15-2-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-15-2-story.jpg",
+      "legende": "Boeing va supprimer environ 5 % des effectifs de sa division avions commerciaux\n\nStephanie Pope, patron de Boeing Commercial Airplanes, a annoncé le 9 novembre aux salariés une réduction d'environ 5 % des effectifs, car la montée en cadence est plus lente que prévu. Cela représente environ 2 500 postes sur les 50 500 employés fin 2025, une partie devant disparaître par départs non remplacés. Les licenciements pourraient être notifiés dès décembre.\n\nÀ lire dans le N° 6 d'Hebdo Aero, avec toutes les sources : lien en bio 👉 hebdo-aero.github.io/Hebdo-Aero\n\nRésumés rédigés avec l'IA à partir des sources citées sur le site.\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    },
+    {
+      "jour": "mercredi",
+      "type": "une",
+      "fichier": "2026-11-15-3.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-15-3.jpg",
+      "story": "2026-11-15-3-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-15-3-story.jpg",
+      "legende": "Les actionnaires d'easyJet approuvent le rachat de 5,7 milliards de livres par Apollo\n\nLe 11 novembre, 97,07 % des voix exprimées lors de l'assemblée convoquée par le tribunal ont soutenu l'offre du fonds américain Apollo, et 96,67 % ont approuvé la résolution de mise en œuvre en assemblée générale. La transaction valorise la compagnie britannique à bas coûts 5,7 milliards de livres sterling.\n\nÀ lire dans le N° 6 d'Hebdo Aero, avec toutes les sources : lien en bio 👉 hebdo-aero.github.io/Hebdo-Aero\n\nRésumés rédigés avec l'IA à partir des sources citées sur le site.\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    },
+    {
+      "jour": "jeudi",
+      "type": "breves",
+      "fichier": "2026-11-15-4.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-15-4.jpg",
+      "story": "2026-11-15-4-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-15-4-story.jpg",
+      "legende": "Ce qu'il fallait aussi retenir cette semaine dans l'aviation commerciale ✈️\n\n▸ Lufthansa reçoit son premier A350-1000, son 700e Airbus\n▸ Emirates devient propriétaire de six A380 jusqu'ici loués auprès de Lesha Bank\n▸ United ouvre le nouveau Concourse E à Washington Dulles\n▸ Une start-up californienne produit du kérosène synthétique à partir de lisier de vaches\n\nLes détails et les sources dans le N° 6 : lien en bio 👉 hebdo-aero.github.io/Hebdo-Aero\n\nRésumés rédigés avec l'IA à partir des sources citées sur le site.\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    },
+    {
+      "jour": "samedi",
+      "type": "demain",
+      "fichier": "2026-11-15-5.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-15-5.jpg",
+      "story": "2026-11-15-5-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-15-5-story.jpg",
+      "legende": "Demain matin, le N° 7 d'Hebdo Aero : toute l'actu de l'aviation commerciale de la semaine, résumée en 5 minutes et sourcée ✈️\n\nLien en bio pour ne pas le rater 👉 hebdo-aero.github.io/Hebdo-Aero\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    }
+  ]
+}
