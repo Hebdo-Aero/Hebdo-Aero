@@ -1,0 +1,34 @@
+{
+  "numero": 7,
+  "date": "2026-11-22",
+  "periode": "16 au 22 novembre 2026",
+  "cartes": [
+    {
+      "jour": "lundi",
+      "type": "chiffre",
+      "fichier": "2026-11-22-1.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-22-1.jpg",
+      "story": "2026-11-22-1-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-22-1-story.jpg",
+      "legende": "17 sur 22 : Nombre de centres de contrôle en route américains dont les communications ont été perturbées le 13 novembre, ce qui a interrompu les départs pendant plus de quatre heures.\n\nC'est le chiffre de la semaine ✈️\n\nÀ lire dans le N° 7 d'Hebdo Aero, avec toutes les sources : lien en bio 👉 hebdo-aero.github.io/Hebdo-Aero\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    },
+    {
+      "jour": "mardi",
+      "type": "breves",
+      "fichier": "2026-11-22-2.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-22-2.jpg",
+      "story": "2026-11-22-2-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-22-2-story.jpg",
+      "legende": "Ce qu'il fallait aussi retenir cette semaine dans l'aviation commerciale ✈️\n\n▸ Belgique : grève nationale, aucun vol régulier possible le 23 novembre de 7 h à 21 h\n▸ Algérie : Tassili Travail Aérien reçoit les deux premiers Cessna SkyCourier africains\n▸ LATAM dévoile la cabine de ses A321XLR, attendus à partir de mars 2027\n▸ Air New Zealand : poursuites pénales envisagées pour information trompeuse sur les indemnisations\n\nLes détails et les sources dans le N° 7 : lien en bio 👉 hebdo-aero.github.io/Hebdo-Aero\n\nRésumés rédigés avec l'IA à partir des sources citées sur le site.\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    },
+    {
+      "jour": "samedi",
+      "type": "demain",
+      "fichier": "2026-11-22-3.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-22-3.jpg",
+      "story": "2026-11-22-3-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-11-22-3-story.jpg",
+      "legende": "Demain matin, le N° 8 d'Hebdo Aero : toute l'actu de l'aviation commerciale de la semaine, résumée en 5 minutes et sourcée ✈️\n\nLien en bio pour ne pas le rater 👉 hebdo-aero.github.io/Hebdo-Aero\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    }
+  ]
+}

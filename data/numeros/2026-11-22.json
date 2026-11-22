@@ -1,0 +1,173 @@
+{
+  "titre": "Panne du contrôle aérien américain, ADS-B In et dégivrage des ATR : la sécurité en tête",
+  "edito": "La sécurité et la fiabilité des systèmes occupent cette semaine le premier plan. Aux États-Unis, la panne du 13 novembre, qui a perturbé les communications de 17 des 22 centres de contrôle en route, fait l'objet d'une enquête de la FAA, tandis que le Congrès a trouvé un accord de principe sur l'ADS-B In après la collision près de Washington et qu'un rapport des National Academies pointe des faiblesses persistantes. En Europe, l'EASA durcit les contrôles du dégivrage des ATR 42 et 72, et la grève des contrôleurs de Skeyes interdit les vols réguliers en Belgique le 23 novembre. Côté compagnies et constructeurs, LATAM détaille la cabine de ses A321XLR, COMAC fait voler son avion électrique CE-25A avec trois personnes à bord, et Air New Zealand s'expose à des poursuites sur l'information donnée aux passagers en matière d'indemnisation.",
+  "illustration": "airport control tower dusk",
+  "chiffre": {
+    "valeur": "17 sur 22",
+    "legende": "Nombre de centres de contrôle en route américains dont les communications ont été perturbées le 13 novembre, ce qui a interrompu les départs pendant plus de quatre heures.",
+    "source": {
+      "nom": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/faa-arkansas-router-upgrade-us-ground-stop"
+    }
+  },
+  "une": [
+    {
+      "titre": "Panne du contrôle aérien américain du 13 novembre : la FAA enquête et Washington demande des fonds",
+      "resume": "La FAA examine comment le remplacement d'un routeur sur un site radio d'El Dorado (Arkansas) a perturbé les communications de 17 des 22 centres de contrôle en route le 13 novembre, bloquant les départs à travers les États-Unis pendant plus de quatre heures. Un autre routeur, à Amarillo (Texas), s'est lui aussi mal comporté malgré plus de 800 km de distance entre les sites. Quatre jours après l'incident, le syndicat des contrôleurs indique que la FAA ne leur a pas détaillé la cause, et des contrôleurs ainsi qu'un ancien enquêteur contestent l'explication officielle.",
+      "categorie": "Sécurité & sûreté",
+      "region": "Amérique du Nord",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/faa-arkansas-router-upgrade-us-ground-stop"
+        },
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/controllers-question-us-atc-outage-explanation"
+        },
+        {
+          "nom": "Le Journal de l'Aviation",
+          "url": "https://www.journal-aviation.com/actualites-transport-aerien/le-gouvernement-americain-veut-50-milliards-de-dollars-pour-moderniser-son-controle-aerien-20261119.html"
+        }
+      ],
+      "illustration": "air traffic control tower"
+    },
+    {
+      "titre": "Washington : accord au Congrès sur l'ADS-B In et rapport sur les failles de sécurité persistantes",
+      "resume": "Le 17 novembre, des parlementaires américains ont conclu un accord de principe pour imposer aux aéronefs civils soumis à l'ADS-B Out un équipement d'identification du trafic proche, à la suite de la collision entre un jet régional d'American Airlines et un hélicoptère de l'armée près de Washington. Les exigences pour les appareils militaires restent à trancher. Le 18 novembre, un rapport des National Academies constate que certaines faiblesses subsistent près de deux ans après l'accident et appelle à renforcer la supervision de la FAA et de l'armée.",
+      "categorie": "Sécurité & sûreté",
+      "region": "Amérique du Nord",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/us-lawmakers-aviation-safety-deal-ads-b-in"
+        },
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/washington-midair-collision-safety-gaps-report"
+        }
+      ],
+      "illustration": "airplane flying over city"
+    },
+    {
+      "titre": "L'EASA impose des contrôles plus fréquents du dégivrage des ATR 42 et ATR 72",
+      "resume": "Une consigne de navigabilité émise le 16 novembre et applicable le 30 novembre exige des opérateurs d'ATR 42 et 72 une vérification de leur système de dégivrage, jusqu'à toutes les 160 heures de vol. L'agence européenne redoute qu'une défaillance de vanne passe inaperçue jusqu'à une rencontre avec le givrage et entraîne une perte de contrôle irrécupérable. Les intervalles avaient déjà été raccourcis en janvier 2025.",
+      "categorie": "Sécurité & sûreté",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/easa-atr-de-icing-system-checks-loss-of-control"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-17-givrage-leasa-resserre-la-surveillance-des-atr-42-et-atr-72-5278902.html"
+        }
+      ],
+      "illustration": "turboprop aircraft winter"
+    }
+  ],
+  "breves": [
+    {
+      "titre": "Belgique : grève nationale, aucun vol régulier possible le 23 novembre de 7 h à 21 h",
+      "resume": "Une partie des contrôleurs de Skeyes participant à la manifestation nationale contre les mesures d'austérité du gouvernement fédéral, le contrôle aérien ne peut être assuré normalement lundi 23 novembre entre 7 h et 21 h. Brussels Airport annule tous les vols passagers au départ et à l'arrivée, et Charleroi indique qu'aucun décollage ni atterrissage ne sera possible sur la même période.",
+      "categorie": "Aéroports & maintenance",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "Aviation24.be",
+          "url": "https://www.aviation24.be/airports/brussels-airport-bru/cancel-all-flights-on-monday-due-to-national-strike/"
+        },
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/belgian-strike-to-disrupt-flights-at-brussels-and-charleroi-airports"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-22-greve-en-belgique-le-trafic-aerien-totalement-paralyse-ce-lundi-tous-les-vols-annules-entre-7-h-et-21-h-5279267.html"
+        }
+      ],
+      "illustration": "empty airport terminal"
+    },
+    {
+      "titre": "Chine : premier vol avec trois personnes à bord pour l'avion régional électrique CE-25A de COMAC",
+      "resume": "Le CE-25A, avion régional électrique de 19 places à dix moteurs carénés développé par COMAC, a effectué le 14 novembre à Binzhou (Shandong) son premier vol avec trois personnes à bord. Le cabinet IDTechEx invite à la prudence sur la capacité des batteries à tenir la distance franchissable annoncée de 400 km.",
+      "categorie": "Innovation & environnement",
+      "region": "Asie-Pacifique",
+      "sources": [
+        {
+          "nom": "Aerobuzz",
+          "url": "https://www.aerobuzz.fr/industrie/la-chine-a-fait-voler-son-avion-regional-electrique/"
+        },
+        {
+          "nom": "Aerobuzz",
+          "url": "https://www.aerobuzz.fr/breves-industrie/le-ce-25a-electrique-de-comac-a-lepreuve-de-ses-batteries/"
+        }
+      ],
+      "illustration": "electric aircraft flight"
+    },
+    {
+      "titre": "Algérie : Tassili Travail Aérien reçoit les deux premiers Cessna SkyCourier africains",
+      "resume": "Tassili Travail Aérien a pris livraison de deux Cessna SkyCourier, immatriculés 7T-VIC et 7T-VID et commandés l'an dernier. Ce sont les deux premiers exemplaires du modèle en Afrique et les premiers en configuration médicale, destinés aux évacuations sanitaires.",
+      "categorie": "Constructeurs & commandes",
+      "region": "Afrique",
+      "sources": [
+        {
+          "nom": "Aerobuzz",
+          "url": "https://www.aerobuzz.fr/aviation-generale/tassili-travail-aerien-a-recu-ses-deux-cessna-skycourier-evasan/"
+        },
+        {
+          "nom": "Le Journal de l'Aviation",
+          "url": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/algerie-tassili-travail-aerien-recoit-2-cessna-skycourier-pour-ses-missions-devacuation-sanitaire-20261120.html"
+        }
+      ],
+      "illustration": "turboprop utility aircraft"
+    },
+    {
+      "titre": "LATAM dévoile la cabine de ses A321XLR, attendus à partir de mars 2027",
+      "resume": "Le 18 novembre, LATAM Airlines Group a présenté la cabine de ses futurs Airbus A321XLR de 174 places : douze suites de classe affaires avec porte, 36 sièges économie à espace additionnel et 126 sièges économie standard. Un écran 4K équipera chaque siège, y compris en économie. Les livraisons doivent débuter en mars 2027.",
+      "categorie": "Constructeurs & commandes",
+      "region": "Amérique latine",
+      "sources": [
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-19-des-suites-avec-porte-dans-un-monocouloir-latam-devoile-son-airbus-a321xlr-5279199.html"
+        },
+        {
+          "nom": "Aviation24.be",
+          "url": "https://www.aviation24.be/airlines/latam/latam-unveils-a321xlr-suites-ahead-of-march-2027-deliveries/"
+        }
+      ],
+      "illustration": "airplane cabin seats"
+    },
+    {
+      "titre": "Air New Zealand : poursuites pénales envisagées pour information trompeuse sur les indemnisations",
+      "resume": "Le 19 novembre, la Commerce Commission néo-zélandaise a annoncé qu'elle engagerait des poursuites contre Air New Zealand devant le tribunal de district d'Auckland, au titre du Fair Trading Act. Elle reproche à la compagnie d'avoir induit en erreur des passagers sur leurs droits à indemnisation après des retards ou annulations, et d'avoir rejeté des demandes qu'elle aurait dû honorer. Le transporteur a présenté ses excuses.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Asie-Pacifique",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/air-new-zealand-criminal-charges-passenger-compensation"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-21-vols-perturbes-air-new-zealand-accusee-davoir-minimise-les-droits-de-ses-clients-5279233.html"
+        }
+      ],
+      "illustration": "passengers waiting airport delay"
+    }
+  ],
+  "numero": 7,
+  "date": "2026-11-22",
+  "debut": "2026-11-16",
+  "fin": "2026-11-22",
+  "genere_par": "claude-sonnet-5-5",
+  "genere_le": "2026-11-22T13:23:20+00:00",
+  "image": {
+    "fichier": "2026-11-22-couverture.jpg",
+    "auteur": "lapisbleue",
+    "page": "https://pixabay.com/photos/airport-airplane-sunset-airfield-6670044/",
+    "source": "Pixabay"
+  }
+}

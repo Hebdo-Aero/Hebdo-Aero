@@ -1,0 +1,112 @@
+{
+  "numero": 7,
+  "date": "2026-11-22",
+  "questions": [
+    {
+      "niveau": "curieux",
+      "sujet": "breve-1",
+      "question": "Pourquoi le contrôle aérien belge ne pourra-t-il pas fonctionner normalement le lundi 23 novembre ?",
+      "options": [
+        "Des contrôleurs rejoignent une manifestation nationale contre l'austérité",
+        "Une panne informatique touche les centres de contrôle",
+        "Des travaux sont prévus sur les pistes de Bruxelles",
+        "Une tempête de neige est annoncée sur le pays"
+      ],
+      "bonne": 0,
+      "explication": "Une partie des contrôleurs de Skeyes se joint à la mobilisation nationale contre les mesures d'austérité, ce qui empêche d'assurer le trafic comme d'habitude."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-3",
+      "question": "À quel usage sont destinés les deux Cessna SkyCourier livrés à Tassili Travail Aérien ?",
+      "options": [
+        "Les évacuations sanitaires",
+        "Les vols touristiques",
+        "Le transport de courrier",
+        "La lutte contre les incendies"
+      ],
+      "bonne": 0,
+      "explication": "Ces appareils sont les premiers de ce modèle en configuration médicale, conçue pour transporter des patients."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-4",
+      "question": "Quelle compagnie a présenté la cabine de ses futurs Airbus A321XLR le 18 novembre ?",
+      "options": [
+        "LATAM",
+        "Avianca",
+        "Aeroméxico",
+        "Copa Airlines"
+      ],
+      "bonne": 0,
+      "explication": "C'est LATAM Airlines Group qui a dévoilé l'aménagement de ses futurs A321XLR, attendus à partir de mars 2027."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-5",
+      "question": "Pourquoi la Commerce Commission néo-zélandaise veut-elle poursuivre Air New Zealand ?",
+      "options": [
+        "Elle aurait trompé des passagers sur leurs droits à indemnisation",
+        "Elle aurait surréservé ses vols de façon systématique",
+        "Elle aurait facturé des bagages à des tarifs cachés",
+        "Elle aurait minimisé ses émissions de carbone"
+      ],
+      "bonne": 0,
+      "explication": "Le régulateur lui reproche d'avoir mal informé des clients sur les indemnités dues après retards ou annulations, et d'avoir refusé certaines demandes."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-1",
+      "question": "Sur quelle plage horaire aucun vol régulier n'est-il possible en Belgique le 23 novembre ?",
+      "options": [
+        "De 7 h à 21 h",
+        "De 5 h à 19 h",
+        "De 6 h à 22 h",
+        "De 8 h à 20 h"
+      ],
+      "bonne": 0,
+      "explication": "L'interruption du contrôle aérien court de 7 h à 21 h, soit quatorze heures le lundi 23 novembre."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-3",
+      "question": "Quelles sont les immatriculations des deux SkyCourier reçus par Tassili Travail Aérien ?",
+      "options": [
+        "7T-VIC et 7T-VID",
+        "7T-VIA et 7T-VIB",
+        "7T-VID et 7T-VIE",
+        "7T-VIB et 7T-VIC"
+      ],
+      "bonne": 0,
+      "explication": "Les deux exemplaires, premiers de leur type en Afrique, portent les marques 7T-VIC et 7T-VID."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-4",
+      "question": "Combien de suites de classe affaires avec porte compte l'A321XLR de LATAM ?",
+      "options": [
+        "Douze",
+        "Huit",
+        "Seize",
+        "Vingt-quatre"
+      ],
+      "bonne": 0,
+      "explication": "La cabine de 174 places réserve douze suites fermées par une porte à la classe affaires."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-5",
+      "question": "Devant quel tribunal la Commerce Commission engagera-t-elle des poursuites contre Air New Zealand ?",
+      "options": [
+        "Le tribunal de district d'Auckland",
+        "Le tribunal de district de Wellington",
+        "Le tribunal de district de Christchurch",
+        "Le tribunal de district de Hamilton"
+      ],
+      "bonne": 0,
+      "explication": "L'action sera portée à Auckland, au titre du Fair Trading Act."
+    }
+  ],
+  "genere_par": "claude-sonnet-5-5",
+  "genere_le": "2026-11-22T13:25:25+00:00"
+}
