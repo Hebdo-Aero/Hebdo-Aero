@@ -1,0 +1,164 @@
+{
+  "numero": 8,
+  "date": "2026-11-29",
+  "questions": [
+    {
+      "niveau": "curieux",
+      "sujet": "une-1",
+      "question": "Quelle compagnie long-courrier low cost a suspendu toutes ses opérations le 26 novembre 2026 faute de financement ?",
+      "options": [
+        "Norwegian",
+        "Norse Atlantic Airways",
+        "Icelandair",
+        "Condor"
+      ],
+      "bonne": 1,
+      "explication": "Norse Atlantic Airways a cloué sa flotte au sol et sa filiale d'exploitation norvégienne a demandé sa faillite."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "une-2",
+      "question": "Xiamen Airlines, filiale de China Southern, a signé pour 50 avions. Chez quel constructeur ?",
+      "options": [
+        "Airbus",
+        "Embraer",
+        "COMAC",
+        "Boeing"
+      ],
+      "bonne": 3,
+      "explication": "L'accord de Xiamen Airlines porte sur 50 Boeing 737-8, soit environ 7,4 milliards de dollars au prix catalogue."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "une-3",
+      "question": "Qui va racheter easyJet pour 5,7 milliards de livres, après l'accord des actionnaires ?",
+      "options": [
+        "Apollo",
+        "Blackstone",
+        "KKR",
+        "Carlyle"
+      ],
+      "bonne": 0,
+      "explication": "Le rachat d'easyJet par Apollo a été approuvé par plus de 80 % des actionnaires de la compagnie."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-1",
+      "question": "Washington propose un droit de douane de 10 % sur les avions finis importés de quel pays ?",
+      "options": [
+        "Canada",
+        "Chine",
+        "Brésil",
+        "France"
+      ],
+      "bonne": 2,
+      "explication": "Le texte viserait les avions Embraer importés du Brésil, ce qui menace de renchérir les commandes de transporteurs régionaux américains."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-5",
+      "question": "Selon Bloomberg, quel constructeur serait en tête de la possible commande de gros-porteurs de Qantas ?",
+      "options": [
+        "Airbus",
+        "Boeing",
+        "Embraer",
+        "COMAC"
+      ],
+      "bonne": 1,
+      "explication": "Le 787 Dreamliner de Boeing dominerait cette possible commande, complétée par quelques Airbus A350, sans annonce officielle."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-2",
+      "question": "Pourquoi la filiale philippine d'AirAsia supprime-t-elle des postes de pilotes ?",
+      "options": [
+        "Prix du kérosène et peso faible",
+        "Grève des contrôleurs aériens",
+        "Fermeture de l'aéroport de Manille",
+        "Retard de livraison d'avions"
+      ],
+      "bonne": 0,
+      "explication": "La filiale invoque le coût du carburant et la faiblesse de la monnaie philippine ; les contrats prennent fin le 31 décembre."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-1",
+      "question": "Combien de Boeing 787 sont concernés par les résiliations de baux notifiées à Norse Atlantic par des loueurs ?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "bonne": 2,
+      "explication": "Les loueurs ont notifié la résiliation des baux des 12 Boeing 787 de la compagnie, ce qu'elle conteste."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-2",
+      "question": "Entre quelles années les 50 Boeing 737-8 de Xiamen Airlines doivent-ils être livrés ?",
+      "options": [
+        "2031 à 2034",
+        "2029 à 2032",
+        "2030 à 2033",
+        "2028 à 2031"
+      ],
+      "bonne": 0,
+      "explication": "Les livraisons sont annoncées de 2031 à 2034, sous réserve des autorisations requises."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-3",
+      "question": "Combien de passagers easyJet a-t-elle transportés sur l'exercice clos le 30 septembre 2026 ?",
+      "options": [
+        "89,2 millions",
+        "92,7 millions",
+        "101,3 millions",
+        "96,4 millions"
+      ],
+      "bonne": 3,
+      "explication": "Le trafic d'easyJet a atteint 96,4 millions de passagers, malgré un bénéfice ajusté en forte baisse."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-4",
+      "question": "Combien de sièges la cabine « GOL Premium » comptera-t-elle par avion ?",
+      "options": [
+        "8",
+        "12",
+        "16",
+        "20"
+      ],
+      "bonne": 1,
+      "explication": "Elle occupera les trois premières rangées de chaque appareil, soit 12 sièges, avec siège central bloqué."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-2",
+      "question": "Jusqu'à quel mois AirAsia versera-t-elle en fin de mois les salaires de ses employés en Malaisie ?",
+      "options": [
+        "Décembre 2026",
+        "Janvier 2027",
+        "Mars 2027",
+        "Juin 2027"
+      ],
+      "bonne": 2,
+      "explication": "Le groupe a confirmé ce décalage de paie pour ses employés malaisiens jusqu'en mars 2027."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-5",
+      "question": "Combien d'appareils comprendrait la possible commande de gros-porteurs de Qantas évoquée par Bloomberg ?",
+      "options": [
+        "10",
+        "15",
+        "25",
+        "20"
+      ],
+      "bonne": 3,
+      "explication": "Bloomberg évoque 20 appareils, en majorité des Boeing 787, Qantas restant en discussion avec les constructeurs."
+    }
+  ],
+  "genere_par": "claude-sonnet-5-5",
+  "genere_le": "2026-11-29T14:19:28+00:00"
+}

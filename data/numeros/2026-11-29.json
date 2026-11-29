@@ -1,0 +1,173 @@
+{
+  "titre": "Norse Atlantic suspend ses vols, Xiamen commande 50 737-8, easyJet en net recul",
+  "edito": "La semaine du 23 au 29 novembre 2026 met en évidence la pression du carburant sur les compagnies : Norse Atlantic Airways a suspendu ses opérations et sa filiale d'exploitation a déposé une demande de faillite, tandis qu'easyJet a vu son bénéfice ajusté fortement reculer sur l'exercice, avec une facture de carburant en hausse de 11 %. Le même facteur est cité à propos des suppressions de postes de pilotes chez la filiale philippine d'AirAsia. Côté constructeurs, Xiamen Airlines a signé pour 50 Boeing 737-8, avec des livraisons prévues entre 2031 et 2034, et Qantas serait en discussion pour une commande de 20 gros-porteurs, selon Bloomberg. Enfin, la proposition américaine d'un droit de 10 % sur les avions Embraer importés du Brésil rappelle que le commerce international pèse aussi sur les commandes d'appareils.",
+  "illustration": "airplane sunset sky",
+  "chiffre": {
+    "valeur": "7,4 Md$",
+    "legende": "Valeur catalogue des 50 Boeing 737-8 commandés par Xiamen Airlines le 24 novembre 2026, avant une remise importante non divulguée.",
+    "source": {
+      "nom": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/xiamen-airlines-signs-deal-for-50-boeing-737-max-8-aircraft"
+    }
+  },
+  "une": [
+    {
+      "titre": "Norse Atlantic cloue sa flotte au sol et fait déposer le bilan de sa filiale norvégienne",
+      "resume": "La compagnie long-courrier low cost Norse Atlantic Airways a suspendu toutes ses opérations le 26 novembre 2026, faute de financement à court terme. Le lendemain, elle a indiqué que des loueurs lui avaient notifié la résiliation des baux de ses 12 Boeing 787, ce qu'elle conteste, et que sa filiale d'exploitation Norse Atlantic Airways AS avait déposé une demande de faillite. Air Journal rattache ses difficultés à la hausse du carburant et à la fin d'un important contrat avec IndiGo ; un rachat avait été évoqué.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/norse-atlantic-airways-files-for-bankruptcy"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-27-norse-atlantic-a-terre-aercap-et-boc-aviation-veulent-recuperer-leurs-787-5279370.html"
+        },
+        {
+          "nom": "Le Journal de l'Aviation",
+          "url": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/la-filiale-norvegienne-de-norse-atlantic-fait-faillite-20261127.html"
+        }
+      ],
+      "illustration": "airplanes parked airport apron"
+    },
+    {
+      "titre": "Xiamen Airlines signe pour 50 Boeing 737-8, environ 7,4 Md$ au prix catalogue",
+      "resume": "Xiamen Airlines, filiale de China Southern, a conclu le 24 novembre 2026 un accord pour 50 Boeing 737-8, selon un document boursier de sa maison mère. La valeur catalogue, moteurs compris, est d'environ 7,4 milliards de dollars, avant une remise importante dont le montant n'est pas communiqué ; les livraisons sont annoncées entre 2031 et 2034 et l'opération reste soumise aux autorisations requises. Air Journal rappelait le même jour qu'aucune commande ferme de compagnie chinoise n'avait été confirmée publiquement six mois après l'engagement portant sur 200 Boeing.",
+      "categorie": "Constructeurs & commandes",
+      "region": "Asie-Pacifique",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/xiamen-airlines-signs-deal-for-50-boeing-737-max-8-aircraft"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-24-boeing-reprend-pied-en-chine-xiamen-airlines-signe-pour-50-737-max-5279305.html"
+        },
+        {
+          "nom": "AirlineGeeks",
+          "url": "https://airlinegeeks.com/2026/11/25/china-southern-orders-50-737-max-jets/"
+        }
+      ],
+      "illustration": "commercial airplane assembly line"
+    },
+    {
+      "titre": "easyJet : bénéfice ajusté en baisse de 89 % sur l'exercice, avant le rachat par Apollo",
+      "resume": "EasyJet a publié le 25 novembre 2026 un bénéfice avant impôt ajusté de 71 millions de livres pour l'exercice clos le 30 septembre, contre 665 millions un an plus tôt. Le chiffre d'affaires a progressé de 6 % à 10,7 milliards de livres et le trafic a atteint 96,4 millions de passagers, mais la facture de carburant a augmenté de 11 % pour approcher 2,5 milliards de livres, dans le contexte de la crise au Moyen-Orient. Ce sont les derniers résultats annuels avant le rachat de 5,7 milliards de livres par Apollo, approuvé par plus de 80 % des actionnaires.",
+      "categorie": "Résultats & marchés",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "FlightGlobal",
+          "url": "https://www.flightglobal.com/airlines/2026/11/easyjet-full-year-profits-tumble-on-higher-fuel-costs/"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-25-easyjet-le-benefice-chute-de-89-avant-le-rachat-par-apollo-5279331.html"
+        },
+        {
+          "nom": "Aerobuzz",
+          "url": "https://www.aerobuzz.fr/breves-transport-aerien/benefice-en-chute-libre-pour-easyjet/"
+        }
+      ],
+      "illustration": "low cost airline aircraft runway"
+    }
+  ],
+  "breves": [
+    {
+      "titre": "Washington propose un droit de douane de 10 % sur les avions Embraer importés du Brésil",
+      "resume": "Le représentant américain au Commerce a proposé le 25 novembre 2026 un droit de 10 % sur les avions finis importés du Brésil. La mesure mettrait fin à l'exemption accordée en juillet, lorsque des produits brésiliens avaient été taxés à 25 %. Le texte n'est pas adopté, mais il menacerait de renchérir les commandes des transporteurs régionaux américains, qui n'ont pas d'équivalent national à l'E175.",
+      "categorie": "Constructeurs & commandes",
+      "region": "Amérique du Nord",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/us-10-percent-tariff-brazilian-aircraft-embraer"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-27-droits-de-douane-sur-embraer-le-pari-risque-de-washington-sur-laviation-regionale-5279360.html"
+        }
+      ],
+      "illustration": "regional jet on tarmac"
+    },
+    {
+      "titre": "AirAsia : perte trimestrielle divisée par plus de deux, mais salaires décalés et pilotes licenciés",
+      "resume": "Le groupe malaisien a annoncé le 23 novembre 2026 une perte nette du troisième trimestre plus de deux fois inférieure à celle du trimestre précédent. Le 27 novembre, il a confirmé que les salaires de ses employés en Malaisie seraient versés en fin de mois jusqu'en mars 2027. Sa filiale philippine supprime une quarantaine de postes de commandants et copilotes, environ 90 selon la presse locale, dont les contrats prennent fin le 31 décembre, en raison du prix du kérosène et d'un peso faible.",
+      "categorie": "Résultats & marchés",
+      "region": "Asie-Pacifique",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/airasia-says-worst-is-over-as-q3-losses-halve-months-after-bailout-rumors"
+        },
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/airasia-philippines-cuts-jobs-faces-strike-as-airasia-group-delays-staff-salaries"
+        },
+        {
+          "nom": "Le Journal de l'Aviation",
+          "url": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/airasia-contrainte-de-decaler-le-paiement-des-salaires-en-fin-de-mois-20261127.html"
+        }
+      ],
+      "illustration": "airline pilots cockpit"
+    },
+    {
+      "titre": "Un MD-11 cargo de FedEx dépasse la piste à Miami, sans blessé",
+      "resume": "Le vol FedEx 910, un McDonnell Douglas MD-11F venu de Memphis, est sorti en bout de piste à l'atterrissage à Miami le soir du 25 novembre 2026. Les deux membres d'équipage sont indemnes. Trois des quatre pistes de l'aéroport ont été fermées et la FAA a imposé un arrêt des départs vers Miami, avec de nombreux retards à la veille de Thanksgiving ; une enquête doit déterminer les causes.",
+      "categorie": "Sécurité & sûreté",
+      "region": "Amérique du Nord",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/fedex-md-11-runway-overrun-miami-airport"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-26-sortie-de-piste-a-miami-un-md-11f-de-fedex-sarrete-pres-de-la-cloture-sans-blesse-5279346.html"
+        }
+      ],
+      "illustration": "cargo plane runway night"
+    },
+    {
+      "titre": "GOL lancera une cabine « GOL Premium » sur toute sa flotte moyen-courrier début 2027",
+      "resume": "La compagnie brésilienne à bas coûts a annoncé le 25 novembre 2026 un nouveau produit premium déployé sur l'ensemble de sa flotte à partir de début 2027. Il comprendra les trois premières rangées, soit 12 sièges par avion, séparées de la cabine principale, avec siège central bloqué, coffres à bagages dédiés, attention de l'équipage et embarquement prioritaire.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Amérique latine",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/brazilian-airline-gol-to-introduce-new-premium-cabin-across-narrowbody-fleet"
+        }
+      ],
+      "illustration": "airplane cabin seats"
+    },
+    {
+      "titre": "Qantas : Boeing en tête d'une possible commande de 20 gros-porteurs, selon Bloomberg",
+      "resume": "Selon Bloomberg, qui cite des sources proches du dossier, une commande de 20 appareils de la compagnie australienne comprendrait des Boeing 787 Dreamliner en majorité et quelques Airbus A350. Qantas a indiqué à l'agence être toujours en discussion avec les constructeurs concernés. Aucune commande n'a été annoncée officiellement.",
+      "categorie": "Constructeurs & commandes",
+      "region": "Asie-Pacifique",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/boeing-qantas-widebody-order-airbus-dreamliner-a350"
+        }
+      ],
+      "illustration": "widebody jet airport gate"
+    }
+  ],
+  "numero": 8,
+  "date": "2026-11-29",
+  "debut": "2026-11-23",
+  "fin": "2026-11-29",
+  "genere_par": "claude-sonnet-5-5",
+  "genere_le": "2026-11-29T14:17:20+00:00",
+  "image": {
+    "fichier": "2026-11-29-couverture.jpg",
+    "auteur": "garten-gg",
+    "page": "https://pixabay.com/photos/aircraft-sunset-silhouette-clouds-1362586/",
+    "source": "Pixabay"
+  }
+}
