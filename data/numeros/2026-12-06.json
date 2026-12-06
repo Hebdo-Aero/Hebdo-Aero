@@ -1,0 +1,135 @@
+{
+  "titre": "FedEx commande 16 cargos Boeing, Air France-KLM devient Aravel, SpiceJet suspend ses vols",
+  "edito": "Cette semaine, le renouvellement des flottes et la recomposition des groupes occupent le devant de la scène. FedEx commande 16 cargos Boeing pour remplacer ses MD-11, tandis qu'Air France-KLM prend le nom d'Aravel Group et affiche l'ambition d'intégrer d'autres compagnies, tout en conservant ses marques commerciales. En Inde, la situation financière du secteur reste tendue : SpiceJet interrompt son service régulier faute de liquidités, et Singapore Airlines approuve un apport pour conserver sa part dans Air India, confrontée à des pertes record. Côté exploitation, KLM annule 92 vols long-courriers en décembre en raison d'avions immobilisés et de difficultés d'approvisionnement en pièces.",
+  "illustration": "airport runway airplane sunset",
+  "chiffre": {
+    "valeur": "4,2 Md$",
+    "legende": "Coût du nouveau Terminal 6 de New York-JFK, dont la première phase a accueilli ses premiers vols le 3 décembre 2026.",
+    "source": {
+      "nom": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/jfk-terminal-6-first-airlines-arrivals-depatures"
+    }
+  },
+  "une": [
+    {
+      "titre": "FedEx commande 16 Boeing 777 cargo et devient le premier client américain du 777-8F",
+      "resume": "FedEx a annoncé le 1er décembre une commande de 16 cargos Boeing destinés à remplacer ses MD-11, qu'elle prévoit de retirer d'ici 2032. Huit 777F seront livrés jusqu'en 2029 et huit 777-8F entre 2032 et 2034. Cette commande est distincte des huit 777F déjà commandés en mars 2025. Il s'agit de la première commande de 777X passée par un opérateur américain.",
+      "categorie": "Constructeurs & commandes",
+      "region": "Amérique du Nord",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/fedex-boeing-777-freighter-order-md-11-retirement"
+        },
+        {
+          "nom": "Le Journal de l'Aviation",
+          "url": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/fedex-commande-16-boeing-777f-et-777-8f-pour-remplacer-ses-md-11-20261202.html"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-12-02-fedex-passe-commande-de-16-boeing-777-dont-huit-777-8f-premier-client-americain-du-nouvel-avion-cargolintegrateur-americain-fedex-a-annonce-le-1%e1%b5%89%ca%b3-decembre-2026-la-commande-de-huit-bo-5279650.html"
+        }
+      ],
+      "illustration": "cargo plane loading"
+    },
+    {
+      "titre": "Air France-KLM devient Aravel Group, les marques commerciales sont conservées",
+      "resume": "Le groupe a présenté le 3 décembre à Paris son nouveau nom, Aravel Group, qui remplacera Air France-KLM vingt-deux ans après sa création. Les marques Air France, KLM, Transavia et Flying Blue restent inchangées. Le nom doit refléter une dimension européenne et faciliter l'intégration d'autres compagnies, notamment SAS, dont le groupe détient 19,9 %. Il s'inspire de l'expression « Art of Travel » et de la Caravelle.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/air-france-klm-changes-name-to-aravel-group"
+        },
+        {
+          "nom": "Aviation24.be",
+          "url": "https://www.aviation24.be/airlines/air-france-klm-group/air-france-klm-unveils-aravel-group-identity/"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-12-04-air-france-klm-disparait-aravel-group-prend-son-envol-le-nom-qui-rend-hommage-a-la-caravelle-5280096.html"
+        }
+      ],
+      "illustration": "airliner tail fins airport"
+    },
+    {
+      "titre": "SpiceJet suspend ses vols réguliers du 5 au 10 décembre faute de trésorerie",
+      "resume": "La compagnie low cost indienne a demandé aux autorités l'autorisation d'interrompre tout son service régulier jusqu'au 10 décembre, car ses liquidités sont épuisées. Elle prévoit d'exploiter des vols charter quotidiens et de reprendre le service régulier le 11 décembre avec un programme révisé. L'annonce intervient trois mois après un accord visant à presque tripler sa flotte active.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Asie-Pacifique",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/spicejet-suspend-scheduled-flights-december"
+        },
+        {
+          "nom": "Aviation24.be",
+          "url": "https://www.aviation24.be/airlines/spicejet/spicejet-to-suspend-scheduled-flights-for-six-days-amid-cash-crisis/"
+        }
+      ],
+      "illustration": "airport departure board"
+    }
+  ],
+  "breves": [
+    {
+      "titre": "Singapore Airlines approuve jusqu'à 935 M$ d'augmentation de capital dans Air India",
+      "resume": "Singapore Airlines a approuvé un investissement pouvant atteindre 87 milliards de roupies, soit environ 935 millions de dollars, pour conserver sa participation de 25,1 % dans Air India. Ce montant s'inscrit dans une levée de fonds pouvant aller jusqu'à 300 milliards de roupies auprès de ses actionnaires, SIA et Tata Sons. La compagnie indienne est confrontée à des pertes record.",
+      "categorie": "Résultats & marchés",
+      "region": "Asie-Pacifique",
+      "sources": [
+        {
+          "nom": "Aviation24.be",
+          "url": "https://www.aviation24.be/airlines/air-india/singapore-airlines-approves-up-to-us936-million-for-air-india/"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-12-02-air-india-singapore-airlines-approuve-une-injection-de-capital-de-935-millions-de-dollars-malgre-les-pertes-5279655.html"
+        }
+      ],
+      "illustration": "airplane wing sunrise"
+    },
+    {
+      "titre": "Ethiopian renforce sa desserte de Conakry à partir de février 2027",
+      "resume": "Ethiopian Airlines ajoutera à partir du 25 février 2027 quatre vols hebdomadaires Addis-Abeba–Conakry, assurés en Boeing 787-8. L'offre totale vers la capitale guinéenne passera de 7 à 11 fréquences par semaine.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Afrique",
+      "sources": [
+        {
+          "nom": "AeroRoutes",
+          "url": "https://www.aeroroutes.com/eng/261204-etmar27cky"
+        }
+      ],
+      "illustration": "airliner takeoff africa savanna"
+    },
+    {
+      "titre": "KLM annule 92 vols long-courriers fin décembre faute d'avions disponibles",
+      "resume": "KLM a confirmé l'annulation de 92 vols long-courriers dans la seconde quinzaine de décembre, soit 46 départs et 46 arrivées à Amsterdam-Schiphol. La compagnie invoque plusieurs problèmes cumulés, dont des dommages sur des appareils et des difficultés d'approvisionnement en pièces de maintenance qui immobilisent des avions plus longtemps.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "Aviation24.be",
+          "url": "https://www.aviation24.be/airlines/air-france-klm-group/klm-royal-dutch-airlines/klm-cancels-92-long-haul-flights-over-christmas-aircraft-shortage/"
+        },
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/klm-cancels-nearly-100-flights-during-christmas-period-due-to-lack-of-aircraft"
+        }
+      ],
+      "illustration": "airplane maintenance hangar"
+    }
+  ],
+  "numero": 9,
+  "date": "2026-12-06",
+  "debut": "2026-11-30",
+  "fin": "2026-12-06",
+  "genere_par": "claude-sonnet-5-5",
+  "genere_le": "2026-12-06T14:26:54+00:00",
+  "image": {
+    "fichier": "2026-12-06-couverture.jpg",
+    "auteur": "FrankyFromGermany",
+    "page": "https://pixabay.com/photos/aircraft-airport-runway-biplane-547105/",
+    "source": "Pixabay"
+  }
+}

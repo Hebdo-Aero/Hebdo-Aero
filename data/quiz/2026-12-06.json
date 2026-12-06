@@ -1,0 +1,164 @@
+{
+  "numero": 9,
+  "date": "2026-12-06",
+  "questions": [
+    {
+      "niveau": "curieux",
+      "sujet": "une-1",
+      "question": "FedEx commande 16 Boeing 777 cargo. Quels avions de sa flotte doivent être remplacés d'ici 2032 ?",
+      "options": [
+        "Les MD-11",
+        "Les Boeing 757",
+        "Les Airbus A300",
+        "Les Boeing 767"
+      ],
+      "bonne": 0,
+      "explication": "FedEx prévoit de retirer ses MD-11 d'ici 2032 et compte sur ces nouveaux cargos Boeing pour prendre le relais."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "une-2",
+      "question": "Quel est le nouveau nom du groupe qui réunit Air France et KLM ?",
+      "options": [
+        "Aravel Group",
+        "Eurovia Group",
+        "Altair Group",
+        "Aeroline Group"
+      ],
+      "bonne": 0,
+      "explication": "Le groupe Air France-KLM a dévoilé le nom Aravel Group, tout en conservant ses marques commerciales."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "une-3",
+      "question": "Pourquoi SpiceJet suspend-elle ses vols réguliers du 5 au 10 décembre ?",
+      "options": [
+        "Elle n'a plus de liquidités",
+        "Une grève de ses pilotes",
+        "Un espace aérien fermé",
+        "Le retrait de sa licence"
+      ],
+      "bonne": 0,
+      "explication": "La compagnie indienne a épuisé sa trésorerie et demande donc à interrompre son service régulier quelques jours."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-1",
+      "question": "Dans quelle compagnie aérienne Singapore Airlines veut-elle conserver sa participation en investissant ?",
+      "options": [
+        "Air India",
+        "IndiGo",
+        "Akasa Air",
+        "Vistara"
+      ],
+      "bonne": 0,
+      "explication": "Singapore Airlines investit pour garder sa part au capital d'Air India, qui subit des pertes record."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-2",
+      "question": "Vers quelle capitale africaine Ethiopian Airlines ajoutera-t-elle des vols à partir de février 2027 ?",
+      "options": [
+        "Conakry",
+        "Dakar",
+        "Bamako",
+        "Freetown"
+      ],
+      "bonne": 0,
+      "explication": "Ethiopian renforce sa desserte de Conakry, capitale de la Guinée, avec quatre vols hebdomadaires supplémentaires."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-3",
+      "question": "Quelle difficulté KLM met-elle en avant pour expliquer l'annulation de vols long-courriers fin décembre ?",
+      "options": [
+        "Des pièces de maintenance difficiles à obtenir",
+        "Une pénurie de carburant",
+        "Une grève des contrôleurs aériens",
+        "Un manque d'équipages"
+      ],
+      "bonne": 0,
+      "explication": "Les retards d'approvisionnement en pièces de maintenance immobilisent des avions KLM plus longtemps, ce qui entraîne les annulations."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-1",
+      "question": "Combien de Boeing 777-8F FedEx recevra-t-elle entre 2032 et 2034 ?",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "bonne": 1,
+      "explication": "Sur les 16 appareils commandés, huit sont des 777-8F attendus entre 2032 et 2034, les huit autres étant des 777F."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-2",
+      "question": "Quelle part du capital de SAS le groupe Aravel détient-il ?",
+      "options": [
+        "9,9 %",
+        "19,9 %",
+        "29,9 %",
+        "34 %"
+      ],
+      "bonne": 1,
+      "explication": "Le groupe détient 19,9 % de SAS, compagnie qu'il pourrait intégrer à terme."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-3",
+      "question": "À quelle date SpiceJet prévoit-elle de reprendre son service régulier avec un programme révisé ?",
+      "options": [
+        "8 décembre",
+        "10 décembre",
+        "11 décembre",
+        "15 décembre"
+      ],
+      "bonne": 2,
+      "explication": "SpiceJet vise une reprise de ses vols réguliers le 11 décembre, après des vols charter quotidiens pendant la suspension."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-1",
+      "question": "Quel pourcentage d'Air India Singapore Airlines détient-elle ?",
+      "options": [
+        "20 %",
+        "25,1 %",
+        "33,3 %",
+        "49 %"
+      ],
+      "bonne": 1,
+      "explication": "L'investissement approuvé vise à maintenir la participation de Singapore Airlines à 25,1 % dans Air India."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-2",
+      "question": "Quel avion Ethiopian utilisera-t-elle sur ses quatre nouveaux vols hebdomadaires vers Conakry ?",
+      "options": [
+        "Boeing 787-8",
+        "Boeing 787-9",
+        "Boeing 737 MAX 8",
+        "Airbus A350-900"
+      ],
+      "bonne": 0,
+      "explication": "Les quatre fréquences supplémentaires seront opérées en Boeing 787-8, portant l'offre de 7 à 11 vols par semaine."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-3",
+      "question": "Combien de vols long-courriers KLM a-t-elle annulés dans la seconde quinzaine de décembre ?",
+      "options": [
+        "46",
+        "92",
+        "138",
+        "184"
+      ],
+      "bonne": 1,
+      "explication": "KLM a annulé 92 vols au total, soit 46 départs et 46 arrivées à Amsterdam-Schiphol."
+    }
+  ],
+  "genere_par": "claude-sonnet-5-5",
+  "genere_le": "2026-12-06T14:29:13+00:00"
+}
