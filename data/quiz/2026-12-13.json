@@ -1,0 +1,164 @@
+{
+  "numero": 10,
+  "date": "2026-12-13",
+  "questions": [
+    {
+      "niveau": "curieux",
+      "sujet": "breve-2",
+      "question": "Quel nouveau nom le groupe Air France-KLM adopte-t-il, vingt-deux ans après sa création ?",
+      "options": [
+        "Aravel Group",
+        "Aerovia Group",
+        "Altavel Group",
+        "Skyvel Group"
+      ],
+      "bonne": 0,
+      "explication": "Le groupe devient Aravel Group, tandis que ses compagnies conservent chacune leur identité propre."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "une-3",
+      "question": "Quelle compagnie est la première de son pays à exploiter l'Airbus A350-1000, après une livraison au départ de Toulouse ?",
+      "options": [
+        "Air India",
+        "IndiGo",
+        "Vistara",
+        "SpiceJet"
+      ],
+      "bonne": 0,
+      "explication": "Air India a pris en main son premier A350-1000 et l'a convoyé de Toulouse à Delhi."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-6",
+      "question": "Le film AeroSHARK, certifié pour les Airbus A330, s'inspire de la peau de quel animal ?",
+      "options": [
+        "Le requin",
+        "Le dauphin",
+        "L'albatros",
+        "La libellule"
+      ],
+      "bonne": 0,
+      "explication": "Ce revêtement imite la peau du requin afin de réduire la traînée et donc la consommation de carburant."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-1",
+      "question": "Par quels avions Royal Air Maroc remplacera-t-elle ses turbopropulseurs ATR 72-600 en 2027 ?",
+      "options": [
+        "Des Embraer E190",
+        "Des Airbus A220",
+        "Des Boeing 737",
+        "Des ATR 42"
+      ],
+      "bonne": 0,
+      "explication": "La compagnie marocaine s'appuiera sur ses biréacteurs régionaux Embraer E190 pour reprendre les lignes des ATR."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "une-1",
+      "question": "Que prévoit l'IATA pour les bénéfices des compagnies aériennes mondiales en 2027 par rapport à 2026 ?",
+      "options": [
+        "Une baisse",
+        "Une hausse",
+        "Une stabilité",
+        "Des pertes générales"
+      ],
+      "bonne": 0,
+      "explication": "L'IATA anticipe un recul du bénéfice net, malgré des recettes record, en raison d'une facture de carburant elle aussi record."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-5",
+      "question": "Selon l'IATA, pourquoi de nombreux vols au Moyen-Orient ont-ils parcouru des kilomètres supplémentaires en 2026 ?",
+      "options": [
+        "À cause de fermetures d'espace aérien",
+        "À cause de vents contraires",
+        "À cause de grèves de contrôleurs",
+        "À cause de pénuries de carburant"
+      ],
+      "bonne": 0,
+      "explication": "Les compagnies ont dû contourner des zones fermées, ce qui a allongé leurs trajets."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-1",
+      "question": "Quelle marge nette l'IATA prévoit-elle pour l'ensemble des compagnies aériennes en 2027 ?",
+      "options": [
+        "1,1 %",
+        "1,5 %",
+        "1,8 %",
+        "1,9 %"
+      ],
+      "bonne": 0,
+      "explication": "La marge mondiale reculerait à 1,1 % en 2027, contre 1,8 % l'année précédente."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-2",
+      "question": "Combien de livraisons Airbus doit-il réaliser en décembre pour approcher son objectif annuel d'environ 870 appareils ?",
+      "options": [
+        "161",
+        "138",
+        "145",
+        "175"
+      ],
+      "bonne": 0,
+      "explication": "Il faudrait 161 livraisons en un mois, soit nettement plus que le précédent record mensuel de 138 de décembre 2019."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-3",
+      "question": "Combien d'A350-1000 Air India a-t-elle commandés au total ?",
+      "options": [
+        "25",
+        "15",
+        "20",
+        "30"
+      ],
+      "bonne": 0,
+      "explication": "Le premier exemplaire livré, VT-JRP, s'inscrit dans une commande totale de 25 appareils."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-3",
+      "question": "Quel type d'avion SATENA utilisera pour la nouvelle liaison Medellín Olaya Herrera–Montería, ouverte dès le 14 décembre ?",
+      "options": [
+        "ERJ145",
+        "ATR 72",
+        "DHC-6-300",
+        "Embraer E190"
+      ],
+      "bonne": 0,
+      "explication": "Montería sera desservie en ERJ145, alors que la ligne vers Armenia sera assurée en ATR 72."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-5",
+      "question": "Quel total de kilomètres supplémentaires les vols touchés par les fermetures d'espace aérien ont-ils cumulé entre mars et octobre 2026 ?",
+      "options": [
+        "73,3 millions",
+        "48,2 millions",
+        "152 millions",
+        "482 millions"
+      ],
+      "bonne": 0,
+      "explication": "L'étude de l'IATA chiffre le détour cumulé à 73,3 millions de km, sur un échantillon de 482 358 vols."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-1",
+      "question": "Combien d'ATR 72-600 Royal Air Maroc compte-t-elle retirer de sa flotte entre février et septembre 2027 ?",
+      "options": [
+        "Six",
+        "Quatre",
+        "Cinq",
+        "Huit"
+      ],
+      "bonne": 0,
+      "explication": "La compagnie prévoit de se séparer de six ATR 72-600 sur cette période."
+    }
+  ],
+  "genere_par": "claude-sonnet-5-5",
+  "genere_le": "2026-12-13T19:59:49+00:00"
+}

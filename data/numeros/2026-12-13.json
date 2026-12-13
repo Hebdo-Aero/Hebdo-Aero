@@ -1,0 +1,186 @@
+{
+  "titre": "Profits en recul pour 2027 selon l'IATA, Airbus face à un décembre record, Air India reçoit son A350-1000",
+  "edito": "Les perspectives de l'IATA publiées le 8 décembre annoncent un bénéfice net mondial de 13,9 milliards de dollars en 2027, en baisse par rapport à 2026, malgré des recettes record, car la facture de carburant atteindrait aussi un niveau inédit. Côté constructeurs, Airbus devrait livrer 161 appareils en décembre, au-dessus de son record mensuel de 138, pour approcher son objectif d'environ 870 livraisons sur l'année. Air India a pour sa part reçu son premier A350-1000, sur 25 commandés, et devient la première compagnie indienne à exploiter ce modèle.",
+  "illustration": "airplane wing sky",
+  "chiffre": {
+    "valeur": "161",
+    "legende": "Nombre de livraisons qu'Airbus devrait réaliser en décembre pour atteindre son objectif d'environ 870 appareils, alors que son record mensuel est de 138.",
+    "source": {
+      "nom": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/airbus-december-deliveries-2026-target"
+    }
+  },
+  "une": [
+    {
+      "titre": "IATA : les profits des compagnies chuteraient à 13,9 Md$ en 2027, marge de 1,1 %",
+      "resume": "Dans ses perspectives publiées le 8 décembre, l'IATA anticipe un bénéfice net mondial de 13,9 milliards de dollars en 2027, contre 21,6 milliards l'année précédente, soit une marge de 1,1 % contre 1,8 %. Les recettes atteindraient un niveau inédit de 1 315 milliards de dollars, mais la facture de carburant serait elle aussi record. Le bénéfice par passager tomberait à 2,70 dollars ; les marges les plus élevées seraient attendues en Amérique du Nord (1,9 %) et en Europe (1,5 %).",
+      "categorie": "Résultats & marchés",
+      "region": "Monde",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/airline-industry-heading-for-big-squeeze-in-2027-according-to-iata"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-12-10-iata-en-2027-les-compagnies-aeriennes-engrangeront-des-recettes-record-mais-un-benefice-net-en-chute-de-36-5280464.html"
+        },
+        {
+          "nom": "Aerobuzz",
+          "url": "https://www.aerobuzz.fr/transport-aerien/les-compagnies-aeriennes-sur-le-fil-du-rasoir/"
+        }
+      ],
+      "illustration": "airplane wing sky"
+    },
+    {
+      "titre": "Airbus doit livrer un record de 161 avions en décembre pour approcher son objectif",
+      "resume": "Airbus a livré 88 appareils commerciaux en novembre (dont 30 A320neo, 39 A321 et 6 A350), portant le total à 709 sur onze mois. Le constructeur a indiqué aux investisseurs viser environ 870 livraisons en 2026. Cela exigerait 161 livraisons en décembre, contre un record mensuel de 138 établi en décembre 2019.",
+      "categorie": "Constructeurs & commandes",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/airbus-december-deliveries-2026-target"
+        },
+        {
+          "nom": "Aerobuzz",
+          "url": "https://www.aerobuzz.fr/breves-industrie/airbus-a-livre-88-avions-commerciaux-en-novembre-2026/"
+        }
+      ],
+      "illustration": "airliner final assembly line"
+    },
+    {
+      "titre": "Air India reçoit son premier A350-1000, sur 25 commandés",
+      "resume": "L'appareil, immatriculé VT-JRP, a quitté Toulouse le 8 décembre vers 19h00 et rejoint Delhi en près de neuf heures. Air India devient la première compagnie indienne à exploiter l'A350-1000. La mise en service commerciale doit encore attendre la fin des préparatifs réglementaires.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Asie-Pacifique",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/airbus-delivers-air-indias-first-a350-1000-widebody-aircraft"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-12-10-le-premier-a350-1000-dair-india-est-arrive-a-delhi-une-premiere-pour-laviation-indienne-5280473.html"
+        },
+        {
+          "nom": "Le Journal de l'Aviation",
+          "url": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/air-india-recoit-son-1er-airbus-a350-1000-20261210.html"
+        }
+      ],
+      "illustration": "widebody airliner landing"
+    }
+  ],
+  "breves": [
+    {
+      "titre": "Royal Air Maroc prévoit de retirer ses six ATR 72-600 en 2027",
+      "resume": "La compagnie nationale marocaine compte se séparer de ses six ATR 72-600 entre février et septembre 2027. Ces turbopropulseurs seront remplacés par ses biréacteurs régionaux Embraer E190.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Afrique",
+      "sources": [
+        {
+          "nom": "Le Journal de l'Aviation",
+          "url": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/royal-air-maroc-veut-se-separer-de-tous-ses-atr-72-600-en-2027-20261209.html"
+        }
+      ],
+      "illustration": "turboprop regional aircraft"
+    },
+    {
+      "titre": "Air France-KLM devient Aravel Group, les compagnies conservent leur identité",
+      "resume": "Vingt-deux ans après la fusion de 2004, le groupe Air France-KLM change de nom et devient Aravel Group. Les compagnies actuelles et futures du groupe gardent leurs identités respectives.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "Aerobuzz",
+          "url": "https://www.aerobuzz.fr/breves-transport-aerien/air-france-klm-rebaptise-aravel/"
+        }
+      ],
+      "illustration": "airline headquarters building"
+    },
+    {
+      "titre": "SATENA lance cinq nouvelles liaisons en Colombie en décembre",
+      "resume": "La compagnie colombienne ouvre ce mois-ci cinq routes : Medellín Olaya Herrera–Montería (dès le 14 décembre, ERJ145), Medellín Olaya Herrera–Armenia (dès le 21 décembre, ATR 72), ainsi que Quibdó–Apartadó, Quibdó–Cali et Tumaco–El Charco, opérées en DHC-6-300.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Amérique latine",
+      "sources": [
+        {
+          "nom": "AeroRoutes",
+          "url": "https://www.aeroroutes.com/eng/261210-9rdec26"
+        }
+      ],
+      "illustration": "small regional airplane runway"
+    },
+    {
+      "titre": "Fuite de données via le prestataire APEXX : Ryanair et Jet2 touchées, d'autres compagnies alertent",
+      "resume": "Ryanair a indiqué que les données d'environ 500 000 passagers pouvaient être concernées par une faille chez le prestataire de paiement APEXX, sans atteinte à ses propres systèmes. Selon AeroTime, plus de 575 000 clients de Ryanair et Jet2 sont touchés, tandis que Wizz Air, Virgin Atlantic et LOT ont signalé des incidents distincts ou liés. Les annonces ont eu lieu les 11 et 12 décembre et l'ampleur exacte reste incertaine.",
+      "categorie": "Sécurité & sûreté",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/cyberattacks-put-airline-passenger-data-at-risk-across"
+        },
+        {
+          "nom": "Aviation24.be",
+          "url": "https://www.aviation24.be/airlines/ryanair/ryanair-informs-500000-passengers-after-third-party-data-breach/"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-12-12-ryanair-jet2-wizz-air-trois-low-cost-victimes-de-piratages-des-centaines-de-milliers-de-passagers-exposes-5280676.html"
+        }
+      ],
+      "illustration": "smartphone online payment"
+    },
+    {
+      "titre": "Moyen-Orient : 73,3 millions de km supplémentaires parcourus pour éviter les espaces fermés",
+      "resume": "Selon une étude de l'IATA portant sur 482 358 vols, les routes touchées par les fermetures d'espace aérien ont cumulé 73,3 millions de kilomètres additionnels entre mars et octobre 2026, soit 152 km de plus en moyenne par vol. Les perturbations ont débuté le 28 février 2026.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Moyen-Orient",
+      "sources": [
+        {
+          "nom": "Aviation24.be",
+          "url": "https://www.aviation24.be/organisations/iata-international-air-transport-association/middle-east-airspace-disruption-adds-73-3-million-kilometres-to-flight-routes-iata-study-finds/"
+        },
+        {
+          "nom": "Aerobuzz",
+          "url": "https://www.aerobuzz.fr/transport-aerien/la-guerre-au-moyen-orient-rallonge-les-vols/"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-12-13-contourner-le-moyen-orient-les-avions-ont-parcouru-733-millions-de-kilometres-supplementaires-pour-eviter-les-espaces-aeriens-fermes-5280690.html"
+        }
+      ],
+      "illustration": "flight route map"
+    },
+    {
+      "titre": "L'EASA certifie le film AeroSHARK de Lufthansa Technik pour les Airbus A330",
+      "resume": "L'agence européenne a délivré un certificat de type supplémentaire à Lufthansa Technik pour équiper les A330-200 et A330-300 de ce film inspiré de la peau de requin, qui peut réduire la consommation de carburant jusqu'à 1,2 %. Ce sont les premiers modèles Airbus approuvés, le dispositif étant déjà employé sur plusieurs versions du Boeing 777.",
+      "categorie": "Innovation & environnement",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/easa-approves-aeroshark-film-airbus-a330"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-12-11-aeroshark-laesa-certifie-la-peau-de-requin-anti-trainee-sur-les-airbus-a330-jusqua-12-de-kerosene-en-moins-5280522.html"
+        }
+      ],
+      "illustration": "airliner fuselage surface"
+    }
+  ],
+  "numero": 10,
+  "date": "2026-12-13",
+  "debut": "2026-12-07",
+  "fin": "2026-12-13",
+  "genere_par": "claude-sonnet-5-5",
+  "genere_le": "2026-12-13T19:57:42+00:00",
+  "image": {
+    "fichier": "2026-12-13-couverture.jpg",
+    "auteur": "garten-gg",
+    "page": "https://pixabay.com/photos/aircraft-sunset-silhouette-clouds-1362586/",
+    "source": "Pixabay"
+  }
+}
