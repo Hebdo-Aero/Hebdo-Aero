@@ -1,0 +1,148 @@
+{
+  "titre": "Korean Air et Asiana ne font plus qu'un, deuxième A350F en vol, ROTOR Act adopté",
+  "edito": "La semaine du 14 au 20 décembre 2026 voit aboutir un processus engagé depuis plus de six ans : depuis le 17 décembre, Korean Air et Asiana Airlines opèrent sous un seul nom, avec environ 230 appareils et 126 destinations. Côté industriel, Airbus a fait voler le 15 décembre le second prototype d'A350F, à Toulouse, et maintient son objectif d'une certification EASA en 2027. La sécurité aérienne s'invite aussi dans l'actualité législative américaine : le Congrès a adopté le ROTOR Act, qui exige l'ADS-B In d'ici fin 2031 dans les espaces où l'ADS-B Out est obligatoire, et le texte attend la signature du président. Ces trois dossiers relèvent d'un même calendrier de long terme, où la consolidation des compagnies, le développement des appareils et le durcissement des règles de sécurité avancent par étapes.",
+  "illustration": "airplane sunset sky",
+  "chiffre": {
+    "valeur": "4,3 Md$",
+    "legende": "Valeur de l'accord préliminaire, non encore ferme, signé par Uzbekistan Airways à Miami pour 25 Boeing 737 MAX.",
+    "source": {
+      "nom": "Air Journal",
+      "url": "https://www.air-journal.fr/2026-12-15-uzbekistan-airways-fait-entrer-boeing-dans-ses-monocouloirs-25-avions-737-max-pour-43-milliards-de-dollars-une-premiere-5281467.html"
+    }
+  },
+  "une": [
+    {
+      "titre": "Korean Air et Asiana fusionnent dans les opérations : une seule compagnie depuis le 17 décembre",
+      "resume": "Korean Air a obtenu du ministère sud-coréen des Transports un certificat de transporteur aérien intégré le 16 décembre, la veille de l'intégration complète avec Asiana Airlines. Depuis le 17 décembre, le groupe opère sous le seul nom Korean Air, avec environ 230 appareils et 28 100 salariés, et dessert 126 destinations dans 41 pays. Le processus, engagé il y a plus de six ans, réunit les deux compagnies classiques du pays.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Asie-Pacifique",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/korean-air-completes-asiana-integration-marks-launch-with-bound-for-more-livery"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-12-17-korean-air-obtient-son-aoc-integre-a-la-veille-de-labsorption-dasiana-valide-par-le-ministere-coreen-des-transports-5282009.html"
+        },
+        {
+          "nom": "Le Journal de l'Aviation",
+          "url": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/korean-air-lance-ses-operations-integrees-avec-asiana-20261217.html"
+        }
+      ],
+      "illustration": "airplane tail fleet airport"
+    },
+    {
+      "titre": "Airbus : le deuxième A350F d'essai effectue son premier vol à Toulouse",
+      "resume": "Le 15 décembre, le second prototype d'A350F (MSN701) a décollé de Toulouse-Blagnac pour un vol d'un peu plus de trois heures. Il rejoint le MSN700, en vol depuis septembre. Airbus vise toujours une certification EASA en 2027.",
+      "categorie": "Constructeurs & commandes",
+      "region": "Europe",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/airbus-a350f-second-flight-test-aircraft-maiden"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-12-16-a350f-le-second-prototype-msn701-decolle-et-airbus-accelere-vers-la-certification-easa-prevue-en-2027-5281488.html"
+        }
+      ],
+      "illustration": "cargo aircraft flight test"
+    },
+    {
+      "titre": "Le Congrès américain adopte le ROTOR Act, qui impose l'ADS-B In d'ici fin 2031",
+      "resume": "La Chambre des représentants a approuvé le ROTOR Act par 413 voix contre 9, après le Sénat. Le texte, conçu après la collision en vol de 67 morts entre un avion de PSA Airlines et un Black Hawk de l'armée, exige l'ADS-B In dans les espaces où l'ADS-B Out est obligatoire d'ici fin 2031. Il attend désormais la signature du président Donald Trump.",
+      "categorie": "Sécurité & sûreté",
+      "region": "Amérique du Nord",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/us-congress-passes-rotor-act-ads-b-in-mandate"
+        },
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/rotor-act-clears-congress-dca-midair-crash-families-victims"
+        }
+      ],
+      "illustration": "air traffic control tower"
+    }
+  ],
+  "breves": [
+    {
+      "titre": "TAT Technologies rachète l'activité APU de TurbineAero pour 264 millions de dollars",
+      "resume": "L'israélien TAT Technologies a annoncé le 14 décembre l'acquisition de l'activité de maintenance et révision de groupes auxiliaires de puissance de l'américain TurbineAero pour 264 millions de dollars. L'opération lui apporte une première capacité de maintenance sur les APU Pratt & Whitney et une présence en Asie-Pacifique. Elle est portée par sa filiale Limco-Piedmont.",
+      "categorie": "Aéroports & maintenance",
+      "region": "Monde",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/tat-technologies-turbineaero-apu-mro-acquisition"
+        },
+        {
+          "nom": "Le Journal de l'Aviation",
+          "url": "https://www.journal-aviation.com/actualites-mro-support/maintenance-equipements/mro-tat-technologies-va-acquerir-les-activites-de-maintenance-dapu-de-turbineaero-20261217.html"
+        }
+      ],
+      "illustration": "aircraft engine maintenance"
+    },
+    {
+      "titre": "Le Somaliland ferme son espace aérien à Somali Airlines, deux jours après sa reprise",
+      "resume": "Somali Airlines, compagnie nationale somalienne revenue dans les airs après 35 ans d'arrêt, s'est vu interdire l'accès aux aéroports et à l'espace aérien du Somaliland deux jours plus tard. Hargeisa, capitale de cette région du nord de la Somalie ayant fait sécession en 1991 et non reconnue internationalement, a pris la décision. Le différend de souveraineté touche ainsi la desserte aérienne.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Afrique",
+      "sources": [
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-12-16-la-region-dissidente-du-somaliland-interdit-lacces-a-son-espace-aerien-a-somali-airlines-recemment-relancee-5281997.html"
+        }
+      ],
+      "illustration": "african airport runway"
+    },
+    {
+      "titre": "Air Tahiti Nui retrouve Sydney, 17 ans après, avec un vol direct en 787-9",
+      "resume": "Air Tahiti Nui a inauguré le 14 décembre sa liaison directe Papeete-Sydney, interrompue depuis 2009. Elle est opérée en Boeing 787-9, avec deux fréquences hebdomadaires, et supprime la correspondance par Auckland. La compagnie polynésienne cherche à s'ouvrir au marché australien et à moins dépendre de l'Europe.",
+      "categorie": "Compagnies & réseaux",
+      "region": "Asie-Pacifique",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/air-tahiti-nui-returns-to-sydney-after-17-years-with-nonstop-flight-from-papeete"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-12-16-air-tahiti-nui-retrouve-sydney-17-ans-apres-le-dreamliner-relance-la-liaison-directe-avec-la-polynesie-5281492.html"
+        }
+      ],
+      "illustration": "tropical island airport"
+    },
+    {
+      "titre": "Collision au roulage à New York-JFK entre un 787 d'El Al et un CRJ900 d'Endeavor Air",
+      "resume": "Peu après minuit le 15 décembre, les dérives d'un Boeing 787-9 d'El Al, en repoussage pour Tel-Aviv, et d'un CRJ900 d'Endeavor Air exploité sous les couleurs de Delta Connection ont été en contact sur l'aire de trafic de JFK. Trois personnes ont été légèrement blessées, selon l'autorité portuaire de New York et du New Jersey.",
+      "categorie": "Sécurité & sûreté",
+      "region": "Amérique du Nord",
+      "sources": [
+        {
+          "nom": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/el-al-boeing-787-delta-connection-crj900-jfk-collision"
+        },
+        {
+          "nom": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-12-15-choc-dempennages-a-new-york-jfk-un-boeing-787-del-al-heurte-un-crj900-dendeavor-air-au-repoussage-5281469.html"
+        }
+      ],
+      "illustration": "airport apron night aircraft"
+    }
+  ],
+  "numero": 11,
+  "date": "2026-12-20",
+  "debut": "2026-12-14",
+  "fin": "2026-12-20",
+  "genere_par": "claude-sonnet-5-5",
+  "genere_le": "2026-12-20T10:51:38+00:00",
+  "image": {
+    "fichier": "2026-12-20-couverture.jpg",
+    "auteur": "garten-gg",
+    "page": "https://pixabay.com/photos/aircraft-sunset-silhouette-clouds-1362586/",
+    "source": "Pixabay"
+  }
+}

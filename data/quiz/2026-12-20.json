@@ -1,0 +1,138 @@
+{
+  "numero": 11,
+  "date": "2026-12-20",
+  "questions": [
+    {
+      "niveau": "curieux",
+      "sujet": "une-1",
+      "question": "Sous quel nom unique le groupe issu de la fusion opère-t-il depuis le 17 décembre ?",
+      "options": [
+        "Asiana Airlines",
+        "Korean Air",
+        "Korea Asiana Group",
+        "Air Korea"
+      ],
+      "bonne": 1,
+      "explication": "Après l'intégration complète des deux compagnies classiques sud-coréennes, seule la marque Korean Air subsiste depuis le 17 décembre."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "une-2",
+      "question": "Quel avion d'Airbus a vu son deuxième prototype d'essai décoller de Toulouse le 15 décembre ?",
+      "options": [
+        "A330neo",
+        "A321XLR",
+        "A350F",
+        "A220-500"
+      ],
+      "bonne": 2,
+      "explication": "C'est le second appareil d'essai de la version cargo de l'A350, le MSN701, qui a effectué son premier vol."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-1",
+      "question": "Quelle activité TAT Technologies rachète-t-elle à l'américain TurbineAero ?",
+      "options": [
+        "La fabrication de sièges",
+        "La maintenance de groupes auxiliaires de puissance",
+        "Les simulateurs de vol",
+        "La révision de trains d'atterrissage"
+      ],
+      "bonne": 1,
+      "explication": "TAT Technologies acquiert l'activité de maintenance et de révision des APU, ces petits groupes qui fournissent l'énergie à l'avion au sol."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-2",
+      "question": "Qui a interdit son espace aérien et ses aéroports à Somali Airlines ?",
+      "options": [
+        "L'Éthiopie",
+        "Djibouti",
+        "Le Somaliland",
+        "Le Kenya"
+      ],
+      "bonne": 2,
+      "explication": "Hargeisa, capitale du Somaliland, région sécessionniste du nord de la Somalie, a fermé son ciel à la compagnie nationale somalienne."
+    },
+    {
+      "niveau": "curieux",
+      "sujet": "breve-3",
+      "question": "Quelle ville Air Tahiti Nui relie-t-elle de nouveau en vol direct depuis Papeete ?",
+      "options": [
+        "Auckland",
+        "Sydney",
+        "Melbourne",
+        "Los Angeles"
+      ],
+      "bonne": 1,
+      "explication": "La liaison directe Papeete-Sydney, interrompue en 2009, a été inaugurée le 14 décembre et évite l'escale d'Auckland."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-1",
+      "question": "Combien de destinations la compagnie intégrée dessert-elle ?",
+      "options": [
+        "96",
+        "126",
+        "156",
+        "186"
+      ],
+      "bonne": 1,
+      "explication": "Le nouveau Korean Air propose 126 destinations réparties dans 41 pays."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "une-2",
+      "question": "En quelle année Airbus vise-t-il la certification EASA de l'A350F ?",
+      "options": [
+        "2026",
+        "2027",
+        "2028",
+        "2029"
+      ],
+      "bonne": 1,
+      "explication": "Malgré ce nouveau prototype en vol, le constructeur maintient son objectif de certification européenne pour 2027."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-1",
+      "question": "Quel est le montant de l'acquisition de l'activité APU de TurbineAero ?",
+      "options": [
+        "164 millions de dollars",
+        "218 millions de dollars",
+        "264 millions de dollars",
+        "312 millions de dollars"
+      ],
+      "bonne": 2,
+      "explication": "L'opération, annoncée le 14 décembre et portée par Limco-Piedmont, représente 264 millions de dollars."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-2",
+      "question": "Après combien d'années d'arrêt Somali Airlines a-t-elle repris les airs ?",
+      "options": [
+        "15 ans",
+        "25 ans",
+        "35 ans",
+        "45 ans"
+      ],
+      "bonne": 2,
+      "explication": "La compagnie nationale somalienne était restée clouée au sol pendant 35 ans avant son retour."
+    },
+    {
+      "niveau": "passionne",
+      "sujet": "breve-3",
+      "question": "Quel modèle d'avion opère la liaison Papeete-Sydney d'Air Tahiti Nui ?",
+      "options": [
+        "Boeing 787-8",
+        "Boeing 787-9",
+        "Airbus A350-900",
+        "Airbus A330-200"
+      ],
+      "bonne": 1,
+      "explication": "La compagnie polynésienne exploite cette ligne avec un Boeing 787-9, à raison de deux vols par semaine."
+    }
+  ],
+  "genere_par": "claude-sonnet-5-5",
+  "genere_le": "2026-12-20T10:53:31+00:00"
+}

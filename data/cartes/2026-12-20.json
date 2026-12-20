@@ -1,0 +1,52 @@
+{
+  "numero": 11,
+  "date": "2026-12-20",
+  "periode": "14 au 20 décembre 2026",
+  "cartes": [
+    {
+      "jour": "lundi",
+      "type": "chiffre",
+      "fichier": "2026-12-20-1.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-12-20-1.jpg",
+      "story": "2026-12-20-1-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-12-20-1-story.jpg",
+      "legende": "4,3 Md$ : Valeur de l'accord préliminaire, non encore ferme, signé par Uzbekistan Airways à Miami pour 25 Boeing 737 MAX.\n\nC'est le chiffre de la semaine ✈️\n\nÀ lire dans le N° 11 d'Hebdo Aero, avec toutes les sources : lien en bio 👉 hebdo-aero.github.io/Hebdo-Aero\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    },
+    {
+      "jour": "mardi",
+      "type": "une",
+      "fichier": "2026-12-20-2.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-12-20-2.jpg",
+      "story": "2026-12-20-2-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-12-20-2-story.jpg",
+      "legende": "Korean Air et Asiana fusionnent dans les opérations : une seule compagnie depuis le 17 décembre\n\nKorean Air a obtenu du ministère sud-coréen des Transports un certificat de transporteur aérien intégré le 16 décembre, la veille de l'intégration complète avec Asiana Airlines. Depuis le 17 décembre, le groupe opère sous le seul nom Korean Air, avec environ 230 appareils et 28 100 salariés, et dessert 126 destinations dans 41 pays.\n\nÀ lire dans le N° 11 d'Hebdo Aero, avec toutes les sources : lien en bio 👉 hebdo-aero.github.io/Hebdo-Aero\n\nRésumés rédigés avec l'IA à partir des sources citées sur le site.\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    },
+    {
+      "jour": "mercredi",
+      "type": "une",
+      "fichier": "2026-12-20-3.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-12-20-3.jpg",
+      "story": "2026-12-20-3-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-12-20-3-story.jpg",
+      "legende": "Airbus : le deuxième A350F d'essai effectue son premier vol à Toulouse\n\nLe 15 décembre, le second prototype d'A350F (MSN701) a décollé de Toulouse-Blagnac pour un vol d'un peu plus de trois heures. Il rejoint le MSN700, en vol depuis septembre. Airbus vise toujours une certification EASA en 2027.\n\nÀ lire dans le N° 11 d'Hebdo Aero, avec toutes les sources : lien en bio 👉 hebdo-aero.github.io/Hebdo-Aero\n\nRésumés rédigés avec l'IA à partir des sources citées sur le site.\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    },
+    {
+      "jour": "jeudi",
+      "type": "breves",
+      "fichier": "2026-12-20-4.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-12-20-4.jpg",
+      "story": "2026-12-20-4-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-12-20-4-story.jpg",
+      "legende": "Ce qu'il fallait aussi retenir cette semaine dans l'aviation commerciale ✈️\n\n▸ TAT Technologies rachète l'activité APU de TurbineAero pour 264 millions de dollars\n▸ Le Somaliland ferme son espace aérien à Somali Airlines, deux jours après sa reprise\n▸ Air Tahiti Nui retrouve Sydney, 17 ans après, avec un vol direct en 787-9\n\nLes détails et les sources dans le N° 11 : lien en bio 👉 hebdo-aero.github.io/Hebdo-Aero\n\nRésumés rédigés avec l'IA à partir des sources citées sur le site.\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    },
+    {
+      "jour": "samedi",
+      "type": "demain",
+      "fichier": "2026-12-20-5.jpg",
+      "url": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-12-20-5.jpg",
+      "story": "2026-12-20-5-story.jpg",
+      "url_story": "http://hebdo-aero.github.io/Hebdo-Aero/cartes/2026-12-20-5-story.jpg",
+      "legende": "Demain matin, le N° 12 d'Hebdo Aero : toute l'actu de l'aviation commerciale de la semaine, résumée en 5 minutes et sourcée ✈️\n\nLien en bio pour ne pas le rater 👉 hebdo-aero.github.io/Hebdo-Aero\n\n#aviation #aeronautique #avgeek #compagniesaeriennes #transportaerien"
+    }
+  ]
+}
